@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Aduneer studies Business Informatics and learns by building: an error monitor in Go, a terminal flashcard app in C++, and a tiny language model in Python."
+      content="Aduneer studies Business Informatics and learns by building: Mullion, small apps for the Windows desktop in Rust; Meatbench, a browser game that grades you like an AI model; an error monitor in Go; and a terminal flashcard app in C++."
     />
     <meta name="theme-color" content="#f3efe6" />
     <meta property="og:type" content="website" />
@@ -52,12 +52,12 @@
       <section class="intro" aria-labelledby="intro-title">
         <div class="wrap intro-grid">
           <div>
-            <h1 id="intro-title">I build small tools to figure out how things work.</h1>
+            <h1 id="intro-title">I build small tools to <span class="intro-mark">figure out</span> how things work.</h1>
             <p class="intro-lead">
               I’m Aduneer, a Business Informatics student working from the
-              backend out, mostly in Go and Python. Lately that’s meant an
-              error monitor in Go, a terminal flashcard app in C++, and a tiny
-              language model in Python.
+              backend out, mostly in Go and Python. Most recently I built
+              Mullion, a set of small Windows desktop apps in Rust, and
+              Meatbench, a browser game that grades you like an AI model.
             </p>
             <div class="intro-links">
               <a class="button" href="#projects">
@@ -115,7 +115,37 @@
         <div class="wrap">
           <div class="section-head">
             <h2 id="projects-title">Projects</h2>
-            <p>Open a card for a preview and the details.</p>
+            <p>Recent work first. Open the smaller cards for a preview and the details.</p>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card" id="project-mullion">
+              <img class="feature-shot" src="assets/mullion-oriel.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Oriel, one of the Mullion apps: a full-screen dashboard with weather, calendar, now playing, CPU and GPU gauges, volume and open windows" />
+              <div class="feature-body">
+                <p class="label">Rust · Tauri · Windows · v1.1</p>
+                <h3>Mullion</h3>
+                <p>Seven small apps for the Windows desktop: a menu bar, a launcher, a dock, window snapping, hot corners, a window overview and a second-screen dashboard. One installer, and it keeps itself up to date.</p>
+                <div class="feature-links">
+                  <a class="button button-sm" href="https://github.com/Aduneer/Mullion/releases/latest" target="_blank" rel="noopener noreferrer">Download <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+                  <a class="text-link" href="https://github.com/Aduneer/Mullion" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+                  <a class="text-link" href="notes/mullion-meatbench.html">Read the note</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="feature-card" id="project-meatbench">
+              <img class="feature-shot" src="assets/meatbench-start.webp" width="800" height="500" loading="lazy" decoding="async" alt="Meatbench's start page, asking: When did AI pass you?" />
+              <div class="feature-body">
+                <p class="label">JavaScript · Pyodide · in the browser</p>
+                <h3>Meatbench</h3>
+                <p>Real items from AI benchmarks like GSM8K and ARC-AGI, graded the way the models were graded. Your result says which month AI passed you, with an honest confidence interval.</p>
+                <div class="feature-links">
+                  <a class="button button-sm" href="https://meatbench.github.io" target="_blank" rel="noopener noreferrer">Play <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+                  <a class="text-link" href="https://github.com/meatbench/meatbench.github.io" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+                  <a class="text-link" href="notes/mullion-meatbench.html">Read the note</a>
+                </div>
+              </div>
+            </article>
           </div>
 
           <!-- Project claims are kept deliberately close to the public repository READMEs. -->
@@ -330,7 +360,6 @@ We built a platform. Platforms are wonderful because they can do anything.</code
 
           <div class="more-work">
             <span class="label">more work</span>
-            <a class="text-link" href="https://github.com/Aduneer/Mullion" target="_blank" rel="noopener noreferrer">Mullion <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
             <a class="text-link" href="https://github.com/Aduneer/FlatScorer" target="_blank" rel="noopener noreferrer">FlatScorer <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
             <a class="text-link" href="https://github.com/Aduneer/gruber-darker-obsidian" target="_blank" rel="noopener noreferrer">Gruber Darker for Obsidian <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
             <a class="text-link" href="https://aduneer.github.io/opalframe/" target="_blank" rel="noopener noreferrer">opalframe <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
@@ -396,6 +425,11 @@ We built a platform. Platforms are wonderful because they can do anything.</code
           </div>
           <ul class="note-list">
             <li>
+              <h3><a href="notes/mullion-meatbench.html">The parts around the code</a></h3>
+              <p>Mullion and Meatbench taught me more about installers, warnings, updates and honest numbers than about features.</p>
+              <span class="label">3 min read</span>
+            </li>
+            <li>
               <h3><a href="notes/faultwing.html">Let the worker do the grouping</a></h3>
               <p>Faultwing accepts an exception quickly, queues it in PostgreSQL, and lets workers claim jobs with <code>FOR UPDATE SKIP LOCKED</code> before grouping them into issues.</p>
               <span class="label">3 min read</span>
@@ -456,6 +490,7 @@ We built a platform. Platforms are wonderful because they can do anything.</code
           </nav>
           <abbr class="footer-sig" title="The 55 AA signature at the end of a legacy boot sector">55 AA</abbr>
         </div>
+          <p class="colophon">Plain HTML, CSS and a little JavaScript. Set in Iosevka and Adwaita Sans. No cookies, no trackers.</p>
       </div>
     </footer>
 

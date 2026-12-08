@@ -1,6 +1,13 @@
 (() => {
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
+  /* For people who open the console. */
+  console.log(
+    '%c    __\n  <(o )___\n   ( ._> /\n    `---\'\n%c\nReading the source? Hi. The duck is on leave,\nso talk to me instead: aduneer@proton.me',
+    'color:#c9a227;font-family:monospace;font-size:13px;line-height:1.2',
+    'color:#5f625d;font-family:monospace;font-size:12px'
+  );
+
   /* ID card: flip it with the button, a tap, or a flick. */
 
   const card = document.querySelector('[data-id-card]');

@@ -22,17 +22,21 @@
   font-display: swap;
 }
 
-/* Cream, near-black, one teal. */
+/* Warm white, near-black, one teal, and a little duck yellow. Polished on
+   purpose: the contrast with the duck is the point. */
 :root {
-  --paper: #f3efe6;
-  --card: #f9f7f1;
-  --ink: #1b1d1c;
-  --ink-2: #343836;
-  --muted: #5f625d;
-  --line: #dcd5c6;
-  --line-strong: #b9b1a1;
+  --paper: #fbfaf7;
+  --card: #ffffff;
+  --ink: #111312;
+  --ink-2: #3c413f;
+  --muted: #6b706d;
+  --line: #e8e5de;
+  --line-strong: #d5d1c7;
   --accent: #1b6f74;
-  --night: #171918;
+  --duck: #f2d45c;
+  --radius: 22px;
+  --radius-lg: 32px;
+  --night: #131514;
   --night-ink: #efe8da;
   --night-muted: #a9aca5;
   --night-line: rgba(239, 232, 218, 0.14);
@@ -54,6 +58,10 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+[id] {
+  scroll-margin-top: 96px;
+}
+
 body {
   min-width: 320px;
   margin: 0;
@@ -62,14 +70,11 @@ body {
   font-family: var(--font-ui);
   font-size: 1.0625rem;
   line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
 }
 
-h1,
-h2,
-h3,
 code,
 pre,
-.brand-name,
 .label {
   font-family: var(--font-mono);
 }
@@ -77,9 +82,10 @@ pre,
 h1,
 h2,
 h3 {
-  font-weight: 700;
-  line-height: 1.15;
-  letter-spacing: -0.01em;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
   text-wrap: balance;
 }
 
@@ -114,8 +120,8 @@ p code {
 }
 
 ::selection {
-  background: var(--accent);
-  color: var(--paper);
+  background: var(--duck);
+  color: var(--ink);
 }
 
 :focus-visible {
@@ -177,6 +183,17 @@ p code {
 
 .site-header {
   border-bottom: 1px solid var(--line);
+  background: rgba(251, 250, 247, 0.86);
+}
+
+@media (min-width: 700px) {
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    -webkit-backdrop-filter: saturate(1.4) blur(14px);
+    backdrop-filter: saturate(1.4) blur(14px);
+  }
 }
 
 .header-inner {
@@ -185,7 +202,7 @@ p code {
   align-items: center;
   justify-content: space-between;
   gap: 10px 32px;
-  min-height: 72px;
+  min-height: 68px;
   padding-block: 12px;
 }
 
@@ -215,14 +232,16 @@ p code {
 
 .brand-name {
   font-size: 1.05rem;
-  font-weight: 700;
+  font-weight: 650;
+  letter-spacing: -0.02em;
 }
 
 .site-nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 24px;
-  font-size: 0.95rem;
+  align-items: center;
+  gap: 4px 26px;
+  font-size: 0.93rem;
 }
 
 .site-nav a {
@@ -242,10 +261,24 @@ p code {
   text-underline-offset: 6px;
 }
 
+/* GitHub sits in the nav as a small pill. */
+.site-nav a[target="_blank"] {
+  padding: 6px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink);
+  transition: border-color 150ms ease;
+}
+
+.site-nav a[target="_blank"]:hover {
+  border-color: var(--ink);
+}
+
 /* Home: intro */
 
 .intro {
-  padding: clamp(56px, 9vw, 112px) 0 clamp(56px, 8vw, 96px);
+  padding: clamp(64px, 10vw, 128px) 0 clamp(64px, 9vw, 112px);
 }
 
 .intro-grid {
@@ -256,18 +289,19 @@ p code {
 }
 
 .intro h1 {
-  max-width: 20ch;
+  max-width: 15ch;
   margin: 0;
-  font-size: clamp(2.3rem, 5vw, 3.5rem);
-  line-height: 1.06;
-  letter-spacing: -0.025em;
+  font-size: clamp(2.6rem, 5.8vw, 4.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.045em;
 }
 
 .intro-lead {
   max-width: 34rem;
-  margin: 24px 0 0;
+  margin: 28px 0 0;
   color: var(--ink-2);
-  font-size: 1.15rem;
+  font-size: clamp(1.1rem, 1.6vw, 1.25rem);
+  line-height: 1.55;
 }
 
 .intro-links {
@@ -275,18 +309,23 @@ p code {
   flex-wrap: wrap;
   align-items: center;
   gap: 14px 26px;
-  margin-top: 32px;
+  margin-top: 36px;
 }
 
 .button {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 10px;
-  padding: 11px 18px;
-  border-radius: 6px;
+  min-height: 46px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 999px;
   background: var(--ink);
-  color: var(--paper);
+  color: #fff;
   font-weight: 600;
+  letter-spacing: -0.01em;
+  cursor: pointer;
   transition: background-color 150ms ease;
 }
 
@@ -317,10 +356,11 @@ p code {
 .id-face {
   grid-area: 1 / 1;
   min-width: 0;
-  padding: 24px 24px 20px;
+  padding: 26px 26px 22px;
   overflow: hidden;
-  border-radius: 12px;
+  border-radius: var(--radius);
   background: var(--night);
+  box-shadow: 0 40px 70px -40px rgba(17, 19, 18, 0.55);
   color: var(--night-ink);
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
@@ -406,7 +446,7 @@ p code {
 .id-stripe {
   display: block;
   height: 30px;
-  margin: -6px -24px 18px;
+  margin: -8px -26px 18px;
   background: #050605;
 }
 
@@ -421,7 +461,7 @@ p code {
 .id-card-head img {
   width: 52px;
   height: 52px;
-  border-radius: 9px;
+  border-radius: 14px;
 }
 
 .id-card-head strong {
@@ -480,7 +520,7 @@ p code {
 .id-back {
   display: flex;
   flex-direction: column;
-  background: #e8e1d3;
+  background: #ece6d8;
   color: var(--ink);
 }
 
@@ -540,8 +580,7 @@ p code {
 /* Sections */
 
 .section {
-  padding: clamp(48px, 7vw, 80px) 0;
-  border-top: 1px solid var(--line);
+  padding: clamp(72px, 10vw, 128px) 0 0;
 }
 
 .section-head {
@@ -550,13 +589,15 @@ p code {
   align-items: baseline;
   justify-content: space-between;
   gap: 8px 24px;
-  margin-bottom: 28px;
+  margin-bottom: clamp(28px, 4vw, 44px);
 }
 
 .section-head h2,
 .about-grid h2 {
   margin: 0;
-  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  font-size: clamp(2rem, 4.2vw, 3.1rem);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
 }
 
 .section-head p {
@@ -564,7 +605,81 @@ p code {
   color: var(--muted);
 }
 
-/* Projects */
+/* Projects: two large cards for the latest work... */
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.feature-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  transition: border-color 150ms ease, box-shadow 200ms ease;
+}
+
+.feature-card:hover,
+.feature-card:focus-within {
+  border-color: var(--line-strong);
+  box-shadow: 0 24px 48px -36px rgba(17, 19, 18, 0.35);
+}
+
+.feature-shot {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top;
+  border-bottom: 1px solid var(--line);
+  background: var(--night);
+}
+
+.feature-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 26px 28px 28px;
+}
+
+.feature-body .label {
+  margin: 0;
+}
+
+.feature-body h3 {
+  margin: 10px 0 0;
+  font-size: 1.9rem;
+  letter-spacing: -0.04em;
+}
+
+.feature-body > p:not(.label) {
+  max-width: 46ch;
+  margin: 10px 0 0;
+  color: var(--ink-2);
+}
+
+.feature-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 22px;
+  margin-top: auto;
+  padding-top: 24px;
+  font-size: 0.95rem;
+}
+
+.button-sm {
+  min-height: 38px;
+  padding: 0 18px;
+  font-size: 0.92rem;
+}
+
+/* ...and the three earlier projects, which open in place. */
 
 .project-grid {
   display: grid;
@@ -576,21 +691,22 @@ p code {
 .project-card {
   min-width: 0;
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: var(--radius);
   background: var(--card);
-  transition: border-color 150ms ease;
+  transition: border-color 150ms ease, box-shadow 200ms ease;
 }
 
 .project-card:hover,
 .project-card:focus-within {
   border-color: var(--line-strong);
+  box-shadow: 0 24px 48px -36px rgba(17, 19, 18, 0.35);
 }
 
 .project-disclosure summary {
   display: flex;
-  min-height: 236px;
+  min-height: 244px;
   flex-direction: column;
-  padding: 22px 22px 20px;
+  padding: 26px 26px 22px;
   cursor: pointer;
   list-style: none;
 }
@@ -601,7 +717,7 @@ p code {
 
 .project-disclosure summary:focus-visible {
   outline-offset: -4px;
-  border-radius: 10px;
+  border-radius: var(--radius);
 }
 
 .project-card-top {
@@ -614,8 +730,9 @@ p code {
 }
 
 .project-card h3 {
-  margin: 26px 0 0;
-  font-size: 1.35rem;
+  margin: 28px 0 0;
+  font-size: 1.55rem;
+  letter-spacing: -0.035em;
 }
 
 .project-summary {
@@ -665,7 +782,7 @@ p code {
 }
 
 .project-details {
-  padding: 20px 22px 22px;
+  padding: 22px 26px 24px;
 }
 
 .project-detail-intro {
@@ -688,8 +805,8 @@ p code {
   margin: 20px auto 0;
   overflow: hidden;
   border: 1px solid var(--line);
-  border-radius: 8px;
-  background: #e9e5db;
+  border-radius: 14px;
+  background: #efece5;
 }
 
 .project-screenshot a {
@@ -764,7 +881,7 @@ p code {
 .review-track li {
   padding: 8px 2px;
   border: 1px solid var(--line);
-  border-radius: 4px;
+  border-radius: 8px;
   text-align: center;
 }
 
@@ -819,7 +936,7 @@ p code {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  padding: 0 22px 20px;
+  padding: 0 26px 24px;
 }
 
 .project-actions a {
@@ -827,10 +944,11 @@ p code {
   align-items: center;
   gap: 6px;
   min-height: 36px;
-  padding: 6px 11px;
+  padding: 6px 14px;
   border: 1px solid var(--line-strong);
-  border-radius: 6px;
+  border-radius: 999px;
   font-size: 0.86rem;
+  font-weight: 500;
   transition: border-color 150ms ease, color 150ms ease;
 }
 
@@ -842,12 +960,27 @@ p code {
 .more-work {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
-  gap: 10px 22px;
-  margin-top: 32px;
-  padding-top: 20px;
-  border-top: 1px solid var(--line);
-  font-size: 0.92rem;
+  align-items: center;
+  gap: 10px;
+  margin-top: 28px;
+  font-size: 0.9rem;
+}
+
+.more-work .label {
+  margin-right: 8px;
+}
+
+.more-work .text-link {
+  padding: 5px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  text-decoration: none;
+  transition: border-color 150ms ease, color 150ms ease;
+}
+
+.more-work .text-link:hover {
+  border-color: var(--line-strong);
 }
 
 /* Lightbox for project previews */
@@ -863,7 +996,7 @@ html:has(.lightbox[open]) {
   padding: 0;
   overflow: hidden;
   border: 0;
-  border-radius: 10px;
+  border-radius: 18px;
   background: var(--night);
   color: var(--night-ink);
 }
@@ -940,9 +1073,9 @@ html:has(.lightbox[open]) {
   display: flex;
   min-width: 0;
   flex-direction: column;
-  padding: 24px;
+  padding: 28px;
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: var(--radius);
   background: var(--card);
 }
 
@@ -956,15 +1089,15 @@ html:has(.lightbox[open]) {
 
 .play-head h3 {
   margin: 0;
-  font-size: 1.35rem;
+  font-size: 1.5rem;
 }
 
 .fugazi-output {
   min-height: 8.6em;
   margin: 18px 0 0;
-  padding: 16px 18px;
-  border-radius: 8px;
-  background: var(--paper);
+  padding: 18px 20px;
+  border-radius: 14px;
+  background: #f4f2ec;
   font-size: 1.1rem;
   line-height: 1.6;
 }
@@ -1016,9 +1149,9 @@ html:has(.lightbox[open]) {
 .flash-form input {
   min-width: 0;
   flex: 1;
-  padding: 10px 12px;
+  padding: 10px 16px;
   border: 1px solid var(--line-strong);
-  border-radius: 6px;
+  border-radius: 999px;
   background: var(--paper);
   color: var(--ink);
   font: 500 1rem var(--font-mono);
@@ -1088,7 +1221,7 @@ html:has(.lightbox[open]) {
   gap: 1px;
   padding: 8px 2px;
   border: 1px solid var(--line);
-  border-radius: 6px;
+  border-radius: 12px;
   text-align: center;
 }
 
@@ -1135,15 +1268,17 @@ html:has(.lightbox[open]) {
   position: relative;
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
-  gap: 6px 32px;
-  padding: 22px 0;
+  gap: 8px 32px;
+  padding: 26px 0;
   border-bottom: 1px solid var(--line);
 }
 
 .note-list h2,
 .note-list h3 {
   margin: 0;
-  font-size: 1.25rem;
+  font-size: 1.4rem;
+  letter-spacing: -0.03em;
+  transition: color 150ms ease;
 }
 
 .note-list h2 a::after,
@@ -1184,7 +1319,9 @@ html:has(.lightbox[open]) {
 .about-body p {
   max-width: 60ch;
   margin: 0 0 1em;
-  font-size: 1.1rem;
+  color: var(--ink-2);
+  font-size: 1.15rem;
+  line-height: 1.65;
 }
 
 /* A rabbit hole for people who look closely: only the ears show until you
@@ -1232,24 +1369,38 @@ html:has(.lightbox[open]) {
 /* Footer */
 
 .site-footer {
-  padding: clamp(56px, 8vw, 88px) 0 28px;
-  background: var(--night);
-  color: var(--night-ink);
+  padding: clamp(80px, 11vw, 136px) 0 40px;
 }
 
 .footer-top {
+  position: relative;
+  isolation: isolate;
   display: flex;
   flex-wrap: wrap;
   align-items: end;
   justify-content: space-between;
   gap: 28px 40px;
-  padding-bottom: 44px;
-  border-bottom: 1px solid var(--night-line);
+  overflow: hidden;
+  padding: clamp(40px, 6vw, 72px);
+  border-radius: var(--radius-lg);
+  background: var(--night);
+  color: var(--night-ink);
+}
+
+.footer-top::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(40% 80% at 100% 0%, rgba(27, 111, 116, 0.5), transparent 70%),
+    radial-gradient(30% 60% at 85% 100%, rgba(242, 212, 92, 0.18), transparent 70%);
 }
 
 .footer-top h2 {
-  margin: 0 0 10px;
-  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin: 0 0 12px;
+  font-size: clamp(2rem, 4.6vw, 3.2rem);
+  letter-spacing: -0.04em;
 }
 
 .footer-top p {
@@ -1259,15 +1410,20 @@ html:has(.lightbox[open]) {
 }
 
 .footer-email {
-  padding-bottom: 4px;
-  border-bottom: 2px solid var(--night-accent);
-  font-family: var(--font-mono);
-  font-size: clamp(1.1rem, 2.4vw, 1.45rem);
-  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 24px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 1.02rem;
+  font-weight: 600;
+  transition: background-color 150ms ease;
 }
 
 .footer-email:hover {
-  color: var(--night-accent);
+  background: var(--duck);
 }
 
 .footer-bottom {
@@ -1276,8 +1432,8 @@ html:has(.lightbox[open]) {
   align-items: baseline;
   justify-content: space-between;
   gap: 12px 24px;
-  padding-top: 22px;
-  color: var(--night-muted);
+  padding-top: 28px;
+  color: var(--muted);
   font-size: 0.9rem;
 }
 
@@ -1292,11 +1448,11 @@ html:has(.lightbox[open]) {
 }
 
 .footer-bottom nav a:hover {
-  color: var(--night-ink);
+  color: var(--ink);
 }
 
 .footer-bottom abbr {
-  color: var(--night-accent);
+  color: var(--accent);
   font-family: var(--font-mono);
   text-decoration: none;
   cursor: help;
@@ -1304,7 +1460,7 @@ html:has(.lightbox[open]) {
 
 /* Bytes 510 and 511: the boot signature sits at offset 0x1FE. */
 .footer-sig::before {
-  color: var(--night-muted);
+  color: var(--muted);
   content: "0x1FE ";
   opacity: 0;
   transition: opacity 150ms ease;
@@ -1317,20 +1473,22 @@ html:has(.lightbox[open]) {
 /* Inner pages */
 
 .page-intro {
-  padding: clamp(48px, 8vw, 96px) 0 clamp(40px, 6vw, 64px);
+  padding: clamp(64px, 9vw, 112px) 0 clamp(40px, 6vw, 64px);
 }
 
 .page-intro h1 {
   margin: 0;
-  font-size: clamp(2.4rem, 5.5vw, 3.8rem);
-  letter-spacing: -0.025em;
+  font-size: clamp(2.8rem, 6.2vw, 4.6rem);
+  line-height: 1.02;
+  letter-spacing: -0.045em;
 }
 
 .page-lead {
   max-width: 38rem;
-  margin: 18px 0 0;
+  margin: 22px 0 0;
   color: var(--ink-2);
-  font-size: 1.15rem;
+  font-size: clamp(1.1rem, 1.6vw, 1.25rem);
+  line-height: 1.55;
 }
 
 .page-intro + .section {
@@ -1407,9 +1565,9 @@ html:has(.lightbox[open]) {
   display: flex;
   min-width: 0;
   flex-direction: column;
-  padding: 26px;
+  padding: 28px;
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: var(--radius);
   background: var(--card);
 }
 
@@ -1424,8 +1582,9 @@ html:has(.lightbox[open]) {
 }
 
 .milestone h2 {
-  margin: 20px 0 12px;
-  font-size: 1.45rem;
+  margin: 22px 0 12px;
+  font-size: 1.6rem;
+  letter-spacing: -0.035em;
 }
 
 .milestone h2 small {
@@ -1500,6 +1659,101 @@ html:has(.lightbox[open]) {
   text-decoration-color: currentColor;
 }
 
+/* Rabbit hole: a short list of other people's projects. The rabbit's paws
+   rest on the top line of the list. */
+
+.hole-intro {
+  padding-bottom: 0;
+}
+
+.hole-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 24px 64px;
+}
+
+.hole-intro-copy {
+  padding-bottom: clamp(36px, 5vw, 56px);
+}
+
+.hole-intro h1 {
+  margin-top: 14px;
+}
+
+.hole-peek {
+  width: clamp(120px, 15vw, 180px);
+  margin-right: clamp(0px, 4vw, 48px);
+}
+
+.shelf-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line-strong);
+}
+
+.shelf-list li {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 6px 32px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.shelf-list h2 {
+  margin: 0;
+  font-size: 1.3rem;
+  letter-spacing: -0.03em;
+}
+
+.shelf-list p {
+  max-width: 52ch;
+  margin: 0;
+  color: var(--ink-2);
+}
+
+.shelf-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px 18px;
+  font-size: 0.92rem;
+  white-space: nowrap;
+}
+
+.hole-note {
+  max-width: 40rem;
+  margin-top: clamp(56px, 8vw, 88px);
+}
+
+.hole-note h2 {
+  margin: 0 0 16px;
+  font-size: clamp(1.7rem, 3.4vw, 2.4rem);
+  letter-spacing: -0.04em;
+}
+
+.hole-note p {
+  margin: 0 0 1em;
+  color: var(--ink-2);
+  font-size: 1.12rem;
+}
+
+@media (max-width: 780px) {
+  .shelf-list li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .shelf-links {
+    justify-content: flex-start;
+  }
+
+  .hole-peek {
+    width: 104px;
+  }
+}
+
 /* Notes: posts */
 
 .breadcrumb {
@@ -1516,23 +1770,24 @@ html:has(.lightbox[open]) {
 }
 
 .note-hero {
-  padding: clamp(40px, 7vw, 80px) 0 clamp(36px, 5vw, 56px);
+  padding: clamp(48px, 8vw, 96px) 0 clamp(40px, 5vw, 60px);
   border-bottom: 1px solid var(--line);
 }
 
 .note-hero h1 {
-  max-width: 22ch;
-  margin: 28px 0 18px;
-  font-size: clamp(2.2rem, 5vw, 3.5rem);
-  line-height: 1.08;
-  letter-spacing: -0.025em;
+  max-width: 18ch;
+  margin: 28px 0 20px;
+  font-size: clamp(2.5rem, 5.6vw, 4.2rem);
+  line-height: 1.02;
+  letter-spacing: -0.045em;
 }
 
 .note-deck {
   max-width: 40rem;
   margin: 0;
   color: var(--ink-2);
-  font-size: 1.2rem;
+  font-size: clamp(1.1rem, 1.6vw, 1.25rem);
+  line-height: 1.55;
 }
 
 .note-byline {
@@ -1548,7 +1803,7 @@ html:has(.lightbox[open]) {
 
 .note-rail {
   position: sticky;
-  top: 32px;
+  top: 100px;
   align-self: start;
   font-size: 0.9rem;
 }
@@ -1598,6 +1853,15 @@ html:has(.lightbox[open]) {
   background: rgba(27, 29, 28, 0.06);
 }
 
+.note-prose kbd {
+  padding: 1px 6px;
+  border: 1px solid rgba(27, 29, 28, 0.16);
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+}
+
 .note-prose .note-intro {
   font-size: 1.28rem;
   line-height: 1.6;
@@ -1605,14 +1869,14 @@ html:has(.lightbox[open]) {
 
 .note-prose h2 {
   margin: 2em 0 0.6em;
-  font-size: 1.55rem;
-  scroll-margin-top: 24px;
+  font-size: 1.75rem;
+  letter-spacing: -0.035em;
 }
 
 .note-quote {
   margin: 32px 0;
   overflow: hidden;
-  border-radius: 10px;
+  border-radius: 18px;
   background: var(--night);
   color: var(--night-ink);
 }
@@ -1647,6 +1911,82 @@ html:has(.lightbox[open]) {
   padding-top: 22px;
   border-top: 1px solid var(--line);
   font-size: 0.95rem;
+}
+
+/* Small touches ------------------------------------------------------------
+   Graph paper behind the page openings, a highlighter, wavy link hovers and
+   the duck where a note ends. Remove this block and the site still stands. */
+
+/* Graph paper behind the openings, fading out before it reaches the text. */
+.intro,
+.page-intro,
+.note-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+}
+
+.intro::before,
+.page-intro::before,
+.note-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background-image: radial-gradient(circle, rgba(17, 19, 18, 0.14) 1px, transparent 1.5px);
+  background-size: 22px 22px;
+  background-position: center;
+  -webkit-mask-image: radial-gradient(ellipse 46% 70% at 78% 48%, #000 10%, transparent 72%);
+  mask-image: radial-gradient(ellipse 46% 70% at 78% 48%, #000 10%, transparent 72%);
+  pointer-events: none;
+}
+
+/* A highlighter pass over two words, done once. */
+.intro-mark {
+  background: linear-gradient(transparent 60%, rgba(242, 212, 92, 0.75) 60%, rgba(242, 212, 92, 0.75) 90%, transparent 90%) no-repeat 0 0 / 100% 100%;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  animation: intro-mark 900ms 350ms cubic-bezier(0.6, 0, 0.2, 1) backwards;
+}
+
+@keyframes intro-mark {
+  from {
+    background-size: 0% 100%;
+  }
+}
+
+/* Links get a wobble of ink on hover. */
+.text-link:hover {
+  text-decoration-style: wavy;
+  text-decoration-thickness: 1px;
+}
+
+/* The duck marks the end of a note. */
+.note-prose > p:last-of-type::after {
+  content: "";
+  display: inline-block;
+  width: 1.1em;
+  height: 1.1em;
+  margin-left: 0.45em;
+  vertical-align: -0.2em;
+  border-radius: 4px;
+  background: url("assets/brand-mark-duck.webp") center / cover;
+}
+
+/* Colophon */
+.colophon {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  opacity: 0.8;
+}
+
+@media (max-width: 900px) {
+  .intro::before {
+    -webkit-mask-image: radial-gradient(ellipse 80% 40% at 50% 78%, #000 10%, transparent 72%);
+    mask-image: radial-gradient(ellipse 80% 40% at 50% 78%, #000 10%, transparent 72%);
+  }
 }
 
 /* Responsive */
@@ -1688,6 +2028,7 @@ html:has(.lightbox[open]) {
 }
 
 @media (max-width: 780px) {
+  .feature-grid,
   .project-grid {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -1704,6 +2045,13 @@ html:has(.lightbox[open]) {
 
   .site-nav {
     gap: 4px 18px;
+  }
+
+  .site-nav a[target="_blank"] {
+    padding: 4px 0;
+    border: 0;
+    background: none;
+    color: var(--muted);
   }
 
   .note-list li {

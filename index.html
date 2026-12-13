@@ -150,11 +150,76 @@
 
           <!-- Project claims are kept deliberately close to the public repository READMEs. -->
           <div class="project-grid">
-            <article class="project-card" id="project-faultwing">
+            <article class="project-card" id="project-sudoswipe">
               <details class="project-disclosure">
                 <summary>
                   <span class="project-card-top">
                     <span>01</span>
+                    <span>Terminal tools</span>
+                  </span>
+                  <h3>sudoswipe</h3>
+                  <span class="project-summary">
+                    A dating app for your terminal: swipe through command-line
+                    tools, leave with an install list.
+                  </span>
+                  <span class="project-trace" aria-hidden="true">ls → eza</span>
+                  <span class="project-explore">
+                    Explore project
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 5v14M6 13l6 6 6-6" />
+                    </svg>
+                  </span>
+                </summary>
+
+                <div class="project-details">
+                  <p class="project-detail-intro">
+                    <span>Why it exists</span>
+                    Picking terminal tools one at a time, with the install
+                    commands at the end instead of twenty open tabs.
+                  </p>
+
+                  <figure class="project-screenshot">
+                    <a href="assets/sudoswipe-share.webp" data-lightbox data-width="1200" data-height="630" aria-label="View a sudoswipe share card larger"><img src="assets/sudoswipe-share.webp" width="1200" height="630" loading="lazy" decoding="async" alt="sudoswipe share card: rust maximalist, 20 matches" /></a>
+                    <figcaption>The share card you get at the end</figcaption>
+                  </figure>
+
+                  <dl class="project-facts">
+                    <div>
+                      <dt>Built around</dt>
+                      <dd>
+                        A static web app in plain HTML, CSS, and JavaScript,
+                        with music synthesised in the browser.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Includes</dt>
+                      <dd>
+                        96 tools, install commands for brew, pacman and AUR,
+                        apt, and Nix, a dotfiles snippet, and a share link that
+                        compares picks with a friend.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Package names</dt>
+                      <dd>
+                        Checked against Repology and nixpkgs, not guessed.
+                      </dd>
+                    </div>
+                  </dl>
+                </div>
+              </details>
+              <div class="project-actions">
+                <a href="https://aduneer.github.io/sudoswipe/" target="_blank" rel="noopener noreferrer">Swipe <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+                <a href="https://github.com/Aduneer/sudoswipe" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+              </div>
+            </article>
+
+
+            <article class="project-card" id="project-faultwing">
+              <details class="project-disclosure">
+                <summary>
+                  <span class="project-card-top">
+                    <span>02</span>
                     <span>Error monitoring</span>
                   </span>
                   <h3>Faultwing</h3>
@@ -213,11 +278,12 @@
               </div>
             </article>
 
+
             <article class="project-card" id="project-flashterm">
               <details class="project-disclosure">
                 <summary>
                   <span class="project-card-top">
-                    <span>02</span>
+                    <span>03</span>
                     <span>Terminal learning</span>
                   </span>
                   <h3>FlashTerm</h3>
@@ -288,74 +354,6 @@
                 <a href="https://github.com/Aduneer/FlashTerm" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
               </div>
             </article>
-
-            <article class="project-card" id="project-fugazi">
-              <details class="project-disclosure">
-                <summary>
-                  <span class="project-card-top">
-                    <span>03</span>
-                    <span>Early experiment</span>
-                  </span>
-                  <h3>Fugazi</h3>
-                  <span class="project-summary">
-                    A tiny language model that borrows the rhythm of a text
-                    corpus, one word at a time.
-                  </span>
-                  <span class="project-trace" aria-hidden="true">order = 2 · seed = 1</span>
-                  <span class="project-explore">
-                    Explore project
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M12 5v14M6 13l6 6 6-6" />
-                    </svg>
-                  </span>
-                </summary>
-
-                <div class="project-details">
-                  <p class="project-detail-intro">
-                    <span>Why it exists</span>
-                    An early step into AI and ML: seeing what a small,
-                    understandable text model can generate.
-                  </p>
-
-                  <figure class="project-screenshot project-screenshot-code">
-                    <div class="fugazi-terminal">
-                      <div class="fugazi-terminal-bar" aria-hidden="true">fugazi / sample run</div>
-                      <pre><code><span>$</span> python -m fugazi --seed 1 --sentences 3
-We built a platform. Platforms are wonderful because they can do anything.</code></pre>
-                    </div>
-                    <figcaption>Excerpt from a reproducible run on the bundled sample corpus</figcaption>
-                  </figure>
-
-                  <dl class="project-facts">
-                    <div>
-                      <dt>Mechanism</dt>
-                      <dd>
-                        A word-level Markov chain that samples from the words
-                        observed after each context in the corpus.
-                      </dd>
-                    </div>
-                    <div>
-                      <dt>Includes</dt>
-                      <dd>
-                        Seeded repeatable runs, a cache keyed to corpus
-                        metadata, and clear errors for unusable input.
-                      </dd>
-                    </div>
-                    <div>
-                      <dt>Scope</dt>
-                      <dd>
-                        A classical n-gram experiment that runs on Python's
-                        standard library, with its limitations documented.
-                      </dd>
-                    </div>
-                  </dl>
-                </div>
-              </details>
-              <div class="project-actions">
-                <a href="https://github.com/Aduneer/Fugazi-bot#usage" target="_blank" rel="noopener noreferrer">Run locally <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
-                <a href="https://github.com/Aduneer/Fugazi-bot" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
-              </div>
-            </article>
           </div>
 
           <div class="more-work">
@@ -363,6 +361,7 @@ We built a platform. Platforms are wonderful because they can do anything.</code
             <a class="text-link" href="https://github.com/Aduneer/FlatScorer" target="_blank" rel="noopener noreferrer">FlatScorer <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
             <a class="text-link" href="https://github.com/Aduneer/gruber-darker-obsidian" target="_blank" rel="noopener noreferrer">Gruber Darker for Obsidian <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
             <a class="text-link" href="https://aduneer.github.io/opalframe/" target="_blank" rel="noopener noreferrer">opalframe <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+            <a class="text-link" href="https://github.com/Aduneer/Fugazi-bot" target="_blank" rel="noopener noreferrer">Fugazi <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
             <a class="text-link" href="https://github.com/Aduneer?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
           </div>
         </div>

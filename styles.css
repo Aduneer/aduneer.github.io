@@ -1903,6 +1903,77 @@ html:has(.lightbox[open]) {
   font-size: 0.85rem;
 }
 
+.note-figure {
+  margin: 32px 0;
+}
+
+.note-figure img {
+  width: 100%;
+  border-radius: 18px;
+}
+
+.note-figure figcaption {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.note-figure figcaption strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.note-watch {
+  margin-top: 0;
+}
+
+.note-watch a {
+  position: relative;
+  display: block;
+}
+
+.note-watch-label {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: var(--night);
+  color: var(--night-ink);
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.5;
+  transition: background 150ms ease;
+}
+
+.note-watch a:hover .note-watch-label {
+  background: var(--accent);
+}
+
+.note-facts {
+  margin: 0 0 1.3em;
+  border-top: 1px solid var(--line);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.note-facts > div {
+  display: grid;
+  grid-template-columns: 10rem minmax(0, 1fr);
+  gap: 16px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.note-facts dt {
+  color: var(--muted);
+}
+
+.note-facts dd {
+  margin: 0;
+}
+
 .note-end {
   display: flex;
   flex-wrap: wrap;

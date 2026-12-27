@@ -331,12 +331,54 @@
     const image = lightbox.querySelector('img');
     const caption = lightbox.querySelector('figcaption');
 
+    // The Please Hold demo has music: the band's own, played along the recorded call.
+    const mute = lightbox.querySelector('.lightbox-sound');
+    let sound = null;
+    const quiet = () => {
+      sound?.pause();
+      sound = null;
+      mute.hidden = true;
+    };
+    mute.addEventListener('click', () => {
+      if (!sound) return;
+      sound.muted = !sound.muted;
+      mute.textContent = sound.muted ? 'Unmute' : 'Mute';
+    });
+
     document.querySelectorAll('[data-lightbox]').forEach((link) => {
       link.addEventListener('click', (event) => {
         if (event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) return;
         event.preventDefault();
         const figure = link.closest('figure');
+        quiet();
         image.src = link.href;
+        if (link.dataset.sound && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          const music = new Audio(link.dataset.sound);
+          sound = music;
+          music.loop = true;
+          music.volume = 0.6;
+          mute.textContent = 'Mute';
+          mute.hidden = false;
+          // Once there's sound, both go back to the start together (the first 4 s are silent, so you don't hear it).
+          // A new address, or the picture goes on where it was.
+          music.addEventListener('playing', () => {
+            if (sound !== music) return;
+            const again = new Image();
+            again.onload = () => {
+              if (sound !== music) return;
+              image.onload = () => {
+                image.onload = null;
+                if (sound === music) music.currentTime = 0;
+              };
+              image.src = again.src;
+            };
+            again.src = `${link.href}?${Date.now()}`;
+          }, { once: true });
+          // In the click itself: phones allow it nowhere else. Without it, the picture goes on alone.
+          music.play().catch(() => {
+            if (sound === music) quiet();
+          });
+        }
         image.width = Number(link.dataset.width);
         image.height = Number(link.dataset.height);
         image.alt = link.dataset.alt || link.querySelector('img')?.alt || '';
@@ -349,7 +391,11 @@
     lightbox.addEventListener('click', (event) => {
       if (event.target === lightbox) lightbox.close();
     });
-    lightbox.addEventListener('close', () => image.removeAttribute('src'));
+    lightbox.addEventListener('close', () => {
+      quiet();
+      image.onload = null;
+      image.removeAttribute('src');
+    });
   }
 
   document.querySelector('[data-play]')?.removeAttribute('hidden');

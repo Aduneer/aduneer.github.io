@@ -1026,6 +1026,37 @@ html:has(.lightbox[open]) {
   font-size: 0.9rem;
 }
 
+.lightbox-sound {
+  position: absolute;
+  right: 56px;
+  bottom: 7px;
+  height: 36px;
+  padding: 0 14px;
+  border: 1px solid var(--night-line);
+  border-radius: 18px;
+  background: transparent;
+  color: var(--night-muted);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.lightbox-sound[hidden] {
+  display: none;
+}
+
+.lightbox:has(.lightbox-sound:not([hidden])) figcaption {
+  padding-right: 150px;
+}
+
+.lightbox-sound:hover {
+  background: #262927;
+}
+
+.lightbox-sound:focus-visible {
+  outline-color: var(--night-accent);
+}
+
 .lightbox-close {
   position: absolute;
   right: 10px;

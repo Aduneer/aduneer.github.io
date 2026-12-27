@@ -1,0 +1,379 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="495" viewBox="0 0 880 495" role="img" aria-label="A recorded run of hold --impatient ./build.sh">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,"Cascadia Mono",Consolas,"DejaVu Sans Mono",monospace;font-size:18px;font-variant-ligatures:none;fill:#fff4e6}
+.d{fill:#b3a09b}.c{fill:#63e6dc}.b{font-size:17px;font-weight:700}.t{font-size:17px;font-weight:700;fill:#1f2a12;text-anchor:middle}.i{font-size:12px;text-anchor:end}
+.r{transform-origin:43px 473px;animation:r 46.53s infinite}@keyframes r{0%{transform:none}9.626%{transform:rotate(0deg)}9.755%{transform:rotate(-9deg)}9.927%{transform:rotate(9deg)}10.099%{transform:rotate(-9deg)}10.271%{transform:rotate(9deg)}10.442%{transform:rotate(-5deg)}10.614%{transform:rotate(0deg)}15.911%{transform:rotate(0deg)}16.040%{transform:rotate(-9deg)}16.212%{transform:rotate(9deg)}16.384%{transform:rotate(-9deg)}16.556%{transform:rotate(9deg)}16.728%{transform:rotate(-5deg)}16.899%{transform:rotate(0deg)}22.630%{transform:rotate(0deg)}22.759%{transform:rotate(-9deg)}22.931%{transform:rotate(9deg)}23.103%{transform:rotate(-9deg)}23.275%{transform:rotate(9deg)}23.447%{transform:rotate(-5deg)}23.619%{transform:rotate(0deg)}29.847%{transform:rotate(0deg)}29.976%{transform:rotate(-9deg)}30.148%{transform:rotate(9deg)}30.320%{transform:rotate(-9deg)}30.492%{transform:rotate(9deg)}30.664%{transform:rotate(-5deg)}30.836%{transform:rotate(0deg)}37.396%{transform:rotate(0deg)}37.525%{transform:rotate(-9deg)}37.697%{transform:rotate(9deg)}37.869%{transform:rotate(-9deg)}38.040%{transform:rotate(9deg)}38.212%{transform:rotate(-5deg)}38.384%{transform:rotate(0deg)}45.067%{transform:rotate(0deg)}45.196%{transform:rotate(-9deg)}45.368%{transform:rotate(9deg)}45.540%{transform:rotate(-9deg)}45.712%{transform:rotate(9deg)}45.884%{transform:rotate(-5deg)}46.056%{transform:rotate(0deg)}55.073%{transform:rotate(0deg)}55.202%{transform:rotate(-9deg)}55.374%{transform:rotate(9deg)}55.545%{transform:rotate(-9deg)}55.717%{transform:rotate(9deg)}55.889%{transform:rotate(-5deg)}56.061%{transform:rotate(0deg)}64.915%{transform:rotate(0deg)}65.044%{transform:rotate(-9deg)}65.216%{transform:rotate(9deg)}65.388%{transform:rotate(-9deg)}65.560%{transform:rotate(9deg)}65.732%{transform:rotate(-5deg)}65.904%{transform:rotate(0deg)}74.379%{transform:rotate(0deg)}74.508%{transform:rotate(-9deg)}74.680%{transform:rotate(9deg)}74.852%{transform:rotate(-9deg)}75.024%{transform:rotate(9deg)}75.196%{transform:rotate(-5deg)}75.368%{transform:rotate(0deg)}82.808%{transform:rotate(0deg)}82.937%{transform:rotate(-9deg)}83.109%{transform:rotate(9deg)}83.281%{transform:rotate(-9deg)}83.453%{transform:rotate(9deg)}83.625%{transform:rotate(-5deg)}83.797%{transform:rotate(0deg)}100%{transform:none}}
+@keyframes s0{0%{visibility:hidden}0.0000%{visibility:visible}1.5365%{visibility:hidden}}.s0{animation:s0 46.53s step-end infinite;visibility:hidden}
+@keyframes s1{0%{visibility:hidden}0.0000%{visibility:visible}1.5365%{visibility:hidden}}.s1{animation:s1 46.53s step-end infinite;visibility:hidden}
+@keyframes s2{0%{visibility:hidden}1.5365%{visibility:visible}1.7429%{visibility:hidden}}.s2{animation:s2 46.53s step-end infinite;visibility:hidden}
+@keyframes s3{0%{visibility:hidden}1.5365%{visibility:visible}1.7429%{visibility:hidden}}.s3{animation:s3 46.53s step-end infinite;visibility:hidden}
+@keyframes s4{0%{visibility:hidden}1.7429%{visibility:visible}1.8051%{visibility:hidden}}.s4{animation:s4 46.53s step-end infinite;visibility:hidden}
+@keyframes s5{0%{visibility:hidden}1.7429%{visibility:visible}1.8051%{visibility:hidden}}.s5{animation:s5 46.53s step-end infinite;visibility:hidden}
+@keyframes s6{0%{visibility:hidden}1.8051%{visibility:visible}1.8307%{visibility:hidden}}.s6{animation:s6 46.53s step-end infinite;visibility:hidden}
+@keyframes s7{0%{visibility:hidden}1.8307%{visibility:visible}2.0170%{visibility:hidden}}.s7{animation:s7 46.53s step-end infinite;visibility:hidden}
+@keyframes s8{0%{visibility:hidden}1.8307%{visibility:visible}2.0884%{visibility:hidden}}.s8{animation:s8 46.53s step-end infinite;visibility:hidden}
+@keyframes s9{0%{visibility:hidden}2.0170%{visibility:visible}2.0884%{visibility:hidden}}.s9{animation:s9 46.53s step-end infinite;visibility:hidden}
+@keyframes s10{0%{visibility:hidden}2.0884%{visibility:visible}2.1711%{visibility:hidden}}.s10{animation:s10 46.53s step-end infinite;visibility:hidden}
+@keyframes s11{0%{visibility:hidden}2.0884%{visibility:visible}2.1711%{visibility:hidden}}.s11{animation:s11 46.53s step-end infinite;visibility:hidden}
+@keyframes s12{0%{visibility:hidden}2.1711%{visibility:visible}2.2795%{visibility:hidden}}.s12{animation:s12 46.53s step-end infinite;visibility:hidden}
+@keyframes s13{0%{visibility:hidden}2.1711%{visibility:visible}2.2795%{visibility:hidden}}.s13{animation:s13 46.53s step-end infinite;visibility:hidden}
+@keyframes s14{0%{visibility:hidden}2.2795%{visibility:visible}2.3709%{visibility:hidden}}.s14{animation:s14 46.53s step-end infinite;visibility:hidden}
+@keyframes s15{0%{visibility:hidden}2.2795%{visibility:visible}2.3709%{visibility:hidden}}.s15{animation:s15 46.53s step-end infinite;visibility:hidden}
+@keyframes s16{0%{visibility:hidden}2.3709%{visibility:visible}2.4961%{visibility:hidden}}.s16{animation:s16 46.53s step-end infinite;visibility:hidden}
+@keyframes s17{0%{visibility:hidden}2.3709%{visibility:visible}2.4961%{visibility:hidden}}.s17{animation:s17 46.53s step-end infinite;visibility:hidden}
+@keyframes s18{0%{visibility:hidden}2.4961%{visibility:visible}2.6124%{visibility:hidden}}.s18{animation:s18 46.53s step-end infinite;visibility:hidden}
+@keyframes s19{0%{visibility:hidden}2.4961%{visibility:visible}2.6124%{visibility:hidden}}.s19{animation:s19 46.53s step-end infinite;visibility:hidden}
+@keyframes s20{0%{visibility:hidden}2.6124%{visibility:visible}2.8142%{visibility:hidden}}.s20{animation:s20 46.53s step-end infinite;visibility:hidden}
+@keyframes s21{0%{visibility:hidden}2.6124%{visibility:visible}2.8142%{visibility:hidden}}.s21{animation:s21 46.53s step-end infinite;visibility:hidden}
+@keyframes s22{0%{visibility:hidden}2.8142%{visibility:visible}2.8262%{visibility:hidden}}.s22{animation:s22 46.53s step-end infinite;visibility:hidden}
+@keyframes s23{0%{visibility:hidden}2.8262%{visibility:visible}2.9254%{visibility:hidden}}.s23{animation:s23 46.53s step-end infinite;visibility:hidden}
+@keyframes s24{0%{visibility:hidden}2.8262%{visibility:visible}2.9254%{visibility:hidden}}.s24{animation:s24 46.53s step-end infinite;visibility:hidden}
+@keyframes s25{0%{visibility:hidden}2.9254%{visibility:visible}3.0117%{visibility:hidden}}.s25{animation:s25 46.53s step-end infinite;visibility:hidden}
+@keyframes s26{0%{visibility:hidden}2.9254%{visibility:visible}3.0117%{visibility:hidden}}.s26{animation:s26 46.53s step-end infinite;visibility:hidden}
+@keyframes s27{0%{visibility:hidden}3.0117%{visibility:visible}3.2593%{visibility:hidden}}.s27{animation:s27 46.53s step-end infinite;visibility:hidden}
+@keyframes s28{0%{visibility:hidden}3.0117%{visibility:visible}3.2593%{visibility:hidden}}.s28{animation:s28 46.53s step-end infinite;visibility:hidden}
+@keyframes s29{0%{visibility:hidden}3.2593%{visibility:visible}3.3969%{visibility:hidden}}.s29{animation:s29 46.53s step-end infinite;visibility:hidden}
+@keyframes s30{0%{visibility:hidden}3.2885%{visibility:visible}3.3969%{visibility:hidden}}.s30{animation:s30 46.53s step-end infinite;visibility:hidden}
+@keyframes s31{0%{visibility:hidden}3.3969%{visibility:visible}3.4950%{visibility:hidden}}.s31{animation:s31 46.53s step-end infinite;visibility:hidden}
+@keyframes s32{0%{visibility:hidden}3.3969%{visibility:visible}3.4950%{visibility:hidden}}.s32{animation:s32 46.53s step-end infinite;visibility:hidden}
+@keyframes s33{0%{visibility:hidden}3.4950%{visibility:visible}3.6686%{visibility:hidden}}.s33{animation:s33 46.53s step-end infinite;visibility:hidden}
+@keyframes s34{0%{visibility:hidden}3.4950%{visibility:visible}3.6686%{visibility:hidden}}.s34{animation:s34 46.53s step-end infinite;visibility:hidden}
+@keyframes s35{0%{visibility:hidden}3.6686%{visibility:visible}3.8137%{visibility:hidden}}.s35{animation:s35 46.53s step-end infinite;visibility:hidden}
+@keyframes s36{0%{visibility:hidden}3.6686%{visibility:visible}3.8137%{visibility:hidden}}.s36{animation:s36 46.53s step-end infinite;visibility:hidden}
+@keyframes s37{0%{visibility:hidden}3.8137%{visibility:visible}3.8275%{visibility:hidden}}.s37{animation:s37 46.53s step-end infinite;visibility:hidden}
+@keyframes s38{0%{visibility:hidden}3.8275%{visibility:visible}3.8819%{visibility:hidden}}.s38{animation:s38 46.53s step-end infinite;visibility:hidden}
+@keyframes s39{0%{visibility:hidden}3.8275%{visibility:visible}3.8819%{visibility:hidden}}.s39{animation:s39 46.53s step-end infinite;visibility:hidden}
+@keyframes s40{0%{visibility:hidden}3.8819%{visibility:visible}3.9848%{visibility:hidden}}.s40{animation:s40 46.53s step-end infinite;visibility:hidden}
+@keyframes s41{0%{visibility:hidden}3.8819%{visibility:visible}3.9848%{visibility:hidden}}.s41{animation:s41 46.53s step-end infinite;visibility:hidden}
+@keyframes s42{0%{visibility:hidden}3.9848%{visibility:visible}4.1352%{visibility:hidden}}.s42{animation:s42 46.53s step-end infinite;visibility:hidden}
+@keyframes s43{0%{visibility:hidden}3.9848%{visibility:visible}4.1352%{visibility:hidden}}.s43{animation:s43 46.53s step-end infinite;visibility:hidden}
+@keyframes s44{0%{visibility:hidden}4.1352%{visibility:visible}4.2463%{visibility:hidden}}.s44{animation:s44 46.53s step-end infinite;visibility:hidden}
+@keyframes s45{0%{visibility:hidden}4.1352%{visibility:visible}4.2463%{visibility:hidden}}.s45{animation:s45 46.53s step-end infinite;visibility:hidden}
+@keyframes s46{0%{visibility:hidden}4.2463%{visibility:visible}4.3907%{visibility:hidden}}.s46{animation:s46 46.53s step-end infinite;visibility:hidden}
+@keyframes s47{0%{visibility:hidden}4.2463%{visibility:visible}4.3907%{visibility:hidden}}.s47{animation:s47 46.53s step-end infinite;visibility:hidden}
+@keyframes s48{0%{visibility:hidden}22.6303%{visibility:visible}29.8474%{visibility:hidden}}.s48{animation:s48 46.53s step-end infinite;visibility:hidden}
+@keyframes s49{0%{visibility:hidden}22.6303%{visibility:visible}}.s49{animation:s49 46.53s step-end infinite}
+@keyframes s50{0%{visibility:hidden}22.6303%{visibility:visible}}.s50{animation:s50 46.53s step-end infinite}
+@keyframes s51{0%{visibility:hidden}29.8474%{visibility:visible}33.8458%{visibility:hidden}}.s51{animation:s51 46.53s step-end infinite;visibility:hidden}
+@keyframes s52{0%{visibility:hidden}29.8474%{visibility:visible}}.s52{animation:s52 46.53s step-end infinite}
+@keyframes s53{0%{visibility:hidden}29.8474%{visibility:visible}}.s53{animation:s53 46.53s step-end infinite}
+@keyframes s54{0%{visibility:hidden}33.8458%{visibility:visible}37.3958%{visibility:hidden}}.s54{animation:s54 46.53s step-end infinite;visibility:hidden}
+@keyframes s55{0%{visibility:hidden}33.8458%{visibility:visible}}.s55{animation:s55 46.53s step-end infinite}
+@keyframes s56{0%{visibility:hidden}37.3958%{visibility:visible}41.0927%{visibility:hidden}}.s56{animation:s56 46.53s step-end infinite;visibility:hidden}
+@keyframes s57{0%{visibility:hidden}37.3958%{visibility:visible}}.s57{animation:s57 46.53s step-end infinite}
+@keyframes s58{0%{visibility:hidden}37.3958%{visibility:visible}}.s58{animation:s58 46.53s step-end infinite}
+@keyframes s59{0%{visibility:hidden}41.0927%{visibility:visible}43.2271%{visibility:hidden}}.s59{animation:s59 46.53s step-end infinite;visibility:hidden}
+@keyframes s60{0%{visibility:hidden}41.0927%{visibility:visible}43.2271%{visibility:hidden}}.s60{animation:s60 46.53s step-end infinite;visibility:hidden}
+@keyframes s61{0%{visibility:hidden}4.3907%{visibility:visible}5.1387%{visibility:hidden}}.s61{animation:s61 46.53s step-end infinite;visibility:hidden}
+@keyframes s62{0%{visibility:hidden}4.3907%{visibility:visible}}.s62{animation:s62 46.53s step-end infinite}
+@keyframes s63{0%{visibility:hidden}5.1387%{visibility:visible}6.1938%{visibility:hidden}}.s63{animation:s63 46.53s step-end infinite;visibility:hidden}
+@keyframes s64{0%{visibility:hidden}6.1938%{visibility:visible}7.9231%{visibility:hidden}}.s64{animation:s64 46.53s step-end infinite;visibility:hidden}
+@keyframes s65{0%{visibility:hidden}6.1938%{visibility:visible}}.s65{animation:s65 46.53s step-end infinite}
+@keyframes s66{0%{visibility:hidden}43.2271%{visibility:visible}44.6208%{visibility:hidden}}.s66{animation:s66 46.53s step-end infinite;visibility:hidden}
+@keyframes s67{0%{visibility:hidden}43.2271%{visibility:visible}44.6208%{visibility:hidden}}.s67{animation:s67 46.53s step-end infinite;visibility:hidden}
+@keyframes s68{0%{visibility:hidden}44.6208%{visibility:visible}45.0674%{visibility:hidden}}.s68{animation:s68 46.53s step-end infinite;visibility:hidden}
+@keyframes s69{0%{visibility:hidden}44.6208%{visibility:visible}45.0674%{visibility:hidden}}.s69{animation:s69 46.53s step-end infinite;visibility:hidden}
+@keyframes s70{0%{visibility:hidden}45.0674%{visibility:visible}46.4106%{visibility:hidden}}.s70{animation:s70 46.53s step-end infinite;visibility:hidden}
+@keyframes s71{0%{visibility:hidden}45.0674%{visibility:visible}46.4106%{visibility:hidden}}.s71{animation:s71 46.53s step-end infinite;visibility:hidden}
+@keyframes s72{0%{visibility:hidden}45.0674%{visibility:visible}}.s72{animation:s72 46.53s step-end infinite}
+@keyframes s73{0%{visibility:hidden}45.0674%{visibility:visible}}.s73{animation:s73 46.53s step-end infinite}
+@keyframes s74{0%{visibility:hidden}46.4106%{visibility:visible}47.9863%{visibility:hidden}}.s74{animation:s74 46.53s step-end infinite;visibility:hidden}
+@keyframes s75{0%{visibility:hidden}46.4106%{visibility:visible}47.9863%{visibility:hidden}}.s75{animation:s75 46.53s step-end infinite;visibility:hidden}
+@keyframes s76{0%{visibility:hidden}47.9863%{visibility:visible}50.0589%{visibility:hidden}}.s76{animation:s76 46.53s step-end infinite;visibility:hidden}
+@keyframes s77{0%{visibility:hidden}47.9863%{visibility:visible}50.0589%{visibility:hidden}}.s77{animation:s77 46.53s step-end infinite;visibility:hidden}
+@keyframes s78{0%{visibility:hidden}50.0589%{visibility:visible}51.5065%{visibility:hidden}}.s78{animation:s78 46.53s step-end infinite;visibility:hidden}
+@keyframes s79{0%{visibility:hidden}50.0589%{visibility:visible}51.5065%{visibility:hidden}}.s79{animation:s79 46.53s step-end infinite;visibility:hidden}
+@keyframes s80{0%{visibility:hidden}51.5065%{visibility:visible}53.1197%{visibility:hidden}}.s80{animation:s80 46.53s step-end infinite;visibility:hidden}
+@keyframes s81{0%{visibility:hidden}51.5065%{visibility:visible}53.1197%{visibility:hidden}}.s81{animation:s81 46.53s step-end infinite;visibility:hidden}
+@keyframes s82{0%{visibility:hidden}53.1197%{visibility:visible}55.0727%{visibility:hidden}}.s82{animation:s82 46.53s step-end infinite;visibility:hidden}
+@keyframes s83{0%{visibility:hidden}53.1197%{visibility:visible}55.0727%{visibility:hidden}}.s83{animation:s83 46.53s step-end infinite;visibility:hidden}
+@keyframes s84{0%{visibility:hidden}55.0727%{visibility:visible}56.9306%{visibility:hidden}}.s84{animation:s84 46.53s step-end infinite;visibility:hidden}
+@keyframes s85{0%{visibility:hidden}55.0727%{visibility:visible}56.9306%{visibility:hidden}}.s85{animation:s85 46.53s step-end infinite;visibility:hidden}
+@keyframes s86{0%{visibility:hidden}55.0727%{visibility:visible}}.s86{animation:s86 46.53s step-end infinite}
+@keyframes s87{0%{visibility:hidden}55.0727%{visibility:visible}}.s87{animation:s87 46.53s step-end infinite}
+@keyframes s88{0%{visibility:hidden}56.9306%{visibility:visible}58.4422%{visibility:hidden}}.s88{animation:s88 46.53s step-end infinite;visibility:hidden}
+@keyframes s89{0%{visibility:hidden}56.9306%{visibility:visible}58.4422%{visibility:hidden}}.s89{animation:s89 46.53s step-end infinite;visibility:hidden}
+@keyframes s90{0%{visibility:hidden}58.4422%{visibility:visible}59.9533%{visibility:hidden}}.s90{animation:s90 46.53s step-end infinite;visibility:hidden}
+@keyframes s91{0%{visibility:hidden}58.4422%{visibility:visible}59.9533%{visibility:hidden}}.s91{animation:s91 46.53s step-end infinite;visibility:hidden}
+@keyframes s92{0%{visibility:hidden}59.9533%{visibility:visible}61.8652%{visibility:hidden}}.s92{animation:s92 46.53s step-end infinite;visibility:hidden}
+@keyframes s93{0%{visibility:hidden}59.9533%{visibility:visible}61.8652%{visibility:hidden}}.s93{animation:s93 46.53s step-end infinite;visibility:hidden}
+@keyframes s94{0%{visibility:hidden}61.8652%{visibility:visible}63.7381%{visibility:hidden}}.s94{animation:s94 46.53s step-end infinite;visibility:hidden}
+@keyframes s95{0%{visibility:hidden}61.8652%{visibility:visible}63.7381%{visibility:hidden}}.s95{animation:s95 46.53s step-end infinite;visibility:hidden}
+@keyframes s96{0%{visibility:hidden}63.7381%{visibility:visible}64.9154%{visibility:hidden}}.s96{animation:s96 46.53s step-end infinite;visibility:hidden}
+@keyframes s97{0%{visibility:hidden}63.7381%{visibility:visible}64.9154%{visibility:hidden}}.s97{animation:s97 46.53s step-end infinite;visibility:hidden}
+@keyframes s98{0%{visibility:hidden}7.9231%{visibility:visible}9.6259%{visibility:hidden}}.s98{animation:s98 46.53s step-end infinite;visibility:hidden}
+@keyframes s99{0%{visibility:hidden}7.9231%{visibility:visible}}.s99{animation:s99 46.53s step-end infinite}
+@keyframes s100{0%{visibility:hidden}64.9154%{visibility:visible}65.2632%{visibility:hidden}}.s100{animation:s100 46.53s step-end infinite;visibility:hidden}
+@keyframes s101{0%{visibility:hidden}64.9154%{visibility:visible}65.2632%{visibility:hidden}}.s101{animation:s101 46.53s step-end infinite;visibility:hidden}
+@keyframes s102{0%{visibility:hidden}64.9154%{visibility:visible}}.s102{animation:s102 46.53s step-end infinite}
+@keyframes s103{0%{visibility:hidden}64.9154%{visibility:visible}}.s103{animation:s103 46.53s step-end infinite}
+@keyframes s104{0%{visibility:hidden}65.2632%{visibility:visible}67.1076%{visibility:hidden}}.s104{animation:s104 46.53s step-end infinite;visibility:hidden}
+@keyframes s105{0%{visibility:hidden}65.2632%{visibility:visible}67.1076%{visibility:hidden}}.s105{animation:s105 46.53s step-end infinite;visibility:hidden}
+@keyframes s106{0%{visibility:hidden}67.1076%{visibility:visible}69.6658%{visibility:hidden}}.s106{animation:s106 46.53s step-end infinite;visibility:hidden}
+@keyframes s107{0%{visibility:hidden}67.1076%{visibility:visible}69.6658%{visibility:hidden}}.s107{animation:s107 46.53s step-end infinite;visibility:hidden}
+@keyframes s108{0%{visibility:hidden}69.6658%{visibility:visible}71.2165%{visibility:hidden}}.s108{animation:s108 46.53s step-end infinite;visibility:hidden}
+@keyframes s109{0%{visibility:hidden}69.6658%{visibility:visible}71.2165%{visibility:hidden}}.s109{animation:s109 46.53s step-end infinite;visibility:hidden}
+@keyframes s110{0%{visibility:hidden}71.2165%{visibility:visible}72.3320%{visibility:hidden}}.s110{animation:s110 46.53s step-end infinite;visibility:hidden}
+@keyframes s111{0%{visibility:hidden}71.2165%{visibility:visible}72.3320%{visibility:hidden}}.s111{animation:s111 46.53s step-end infinite;visibility:hidden}
+@keyframes s112{0%{visibility:hidden}72.3320%{visibility:visible}74.3794%{visibility:hidden}}.s112{animation:s112 46.53s step-end infinite;visibility:hidden}
+@keyframes s113{0%{visibility:hidden}72.3320%{visibility:visible}74.3794%{visibility:hidden}}.s113{animation:s113 46.53s step-end infinite;visibility:hidden}
+@keyframes s114{0%{visibility:hidden}74.3794%{visibility:visible}75.4897%{visibility:hidden}}.s114{animation:s114 46.53s step-end infinite;visibility:hidden}
+@keyframes s115{0%{visibility:hidden}74.3794%{visibility:visible}75.4897%{visibility:hidden}}.s115{animation:s115 46.53s step-end infinite;visibility:hidden}
+@keyframes s116{0%{visibility:hidden}74.3794%{visibility:visible}}.s116{animation:s116 46.53s step-end infinite}
+@keyframes s117{0%{visibility:hidden}74.3794%{visibility:visible}}.s117{animation:s117 46.53s step-end infinite}
+@keyframes s118{0%{visibility:hidden}75.4897%{visibility:visible}77.5890%{visibility:hidden}}.s118{animation:s118 46.53s step-end infinite;visibility:hidden}
+@keyframes s119{0%{visibility:hidden}75.4897%{visibility:visible}77.5890%{visibility:hidden}}.s119{animation:s119 46.53s step-end infinite;visibility:hidden}
+@keyframes s120{0%{visibility:hidden}77.5890%{visibility:visible}79.0814%{visibility:hidden}}.s120{animation:s120 46.53s step-end infinite;visibility:hidden}
+@keyframes s121{0%{visibility:hidden}77.5890%{visibility:visible}79.0814%{visibility:hidden}}.s121{animation:s121 46.53s step-end infinite;visibility:hidden}
+@keyframes s122{0%{visibility:hidden}79.0814%{visibility:visible}80.9657%{visibility:hidden}}.s122{animation:s122 46.53s step-end infinite;visibility:hidden}
+@keyframes s123{0%{visibility:hidden}79.0814%{visibility:visible}80.9657%{visibility:hidden}}.s123{animation:s123 46.53s step-end infinite;visibility:hidden}
+@keyframes s124{0%{visibility:hidden}80.9657%{visibility:visible}82.8081%{visibility:hidden}}.s124{animation:s124 46.53s step-end infinite;visibility:hidden}
+@keyframes s125{0%{visibility:hidden}80.9657%{visibility:visible}82.8081%{visibility:hidden}}.s125{animation:s125 46.53s step-end infinite;visibility:hidden}
+@keyframes s126{0%{visibility:hidden}82.8081%{visibility:visible}}.s126{animation:s126 46.53s step-end infinite}
+@keyframes s127{0%{visibility:hidden}82.8081%{visibility:visible}}.s127{animation:s127 46.53s step-end infinite}
+@keyframes s128{0%{visibility:hidden}82.8081%{visibility:visible}}.s128{animation:s128 46.53s step-end infinite}
+@keyframes s129{0%{visibility:hidden}82.8081%{visibility:visible}}.s129{animation:s129 46.53s step-end infinite}
+@keyframes s130{0%{visibility:hidden}82.8081%{visibility:visible}}.s130{animation:s130 46.53s step-end infinite}
+@keyframes s131{0%{visibility:hidden}9.6259%{visibility:visible}13.3815%{visibility:hidden}}.s131{animation:s131 46.53s step-end infinite;visibility:hidden}
+@keyframes s132{0%{visibility:hidden}9.6259%{visibility:visible}}.s132{animation:s132 46.53s step-end infinite}
+@keyframes s133{0%{visibility:hidden}9.6259%{visibility:visible}}.s133{animation:s133 46.53s step-end infinite}
+@keyframes s134{0%{visibility:hidden}13.3815%{visibility:visible}15.9110%{visibility:hidden}}.s134{animation:s134 46.53s step-end infinite;visibility:hidden}
+@keyframes s135{0%{visibility:hidden}13.3815%{visibility:visible}}.s135{animation:s135 46.53s step-end infinite}
+@keyframes s136{0%{visibility:hidden}15.9110%{visibility:visible}19.8898%{visibility:hidden}}.s136{animation:s136 46.53s step-end infinite;visibility:hidden}
+@keyframes s137{0%{visibility:hidden}15.9110%{visibility:visible}}.s137{animation:s137 46.53s step-end infinite}
+@keyframes s138{0%{visibility:hidden}15.9110%{visibility:visible}}.s138{animation:s138 46.53s step-end infinite}
+@keyframes s139{0%{visibility:hidden}19.8898%{visibility:visible}22.6303%{visibility:hidden}}.s139{animation:s139 46.53s step-end infinite;visibility:hidden}
+@keyframes s140{0%{visibility:hidden}19.8898%{visibility:visible}}.s140{animation:s140 46.53s step-end infinite}
+@keyframes s141{0%{visibility:hidden}9.6259%{visibility:visible}20.1816%{visibility:hidden}}.s141{animation:s141 46.53s step-end infinite;visibility:hidden}
+@keyframes s142{0%{visibility:hidden}20.1816%{visibility:visible}47.4737%{visibility:hidden}}.s142{animation:s142 46.53s step-end infinite;visibility:hidden}
+@keyframes s143{0%{visibility:hidden}47.4737%{visibility:visible}82.8081%{visibility:hidden}}.s143{animation:s143 46.53s step-end infinite;visibility:hidden}
+@keyframes s144{0%{visibility:hidden}82.8081%{visibility:visible}}.s144{animation:s144 46.53s step-end infinite}
+@keyframes s145{0%{visibility:hidden}0.0000%{visibility:visible}7.2877%{visibility:hidden}}.s145{animation:s145 46.53s step-end infinite;visibility:hidden}
+@keyframes s146{0%{visibility:hidden}7.2877%{visibility:visible}9.4367%{visibility:hidden}}.s146{animation:s146 46.53s step-end infinite;visibility:hidden}
+@keyframes s147{0%{visibility:hidden}9.4367%{visibility:visible}11.5856%{visibility:hidden}}.s147{animation:s147 46.53s step-end infinite;visibility:hidden}
+@keyframes s148{0%{visibility:hidden}11.5856%{visibility:visible}13.7346%{visibility:hidden}}.s148{animation:s148 46.53s step-end infinite;visibility:hidden}
+@keyframes s149{0%{visibility:hidden}13.7346%{visibility:visible}15.8836%{visibility:hidden}}.s149{animation:s149 46.53s step-end infinite;visibility:hidden}
+@keyframes s150{0%{visibility:hidden}15.8836%{visibility:visible}18.0326%{visibility:hidden}}.s150{animation:s150 46.53s step-end infinite;visibility:hidden}
+@keyframes s151{0%{visibility:hidden}18.0326%{visibility:visible}20.1816%{visibility:hidden}}.s151{animation:s151 46.53s step-end infinite;visibility:hidden}
+@keyframes s152{0%{visibility:hidden}20.1816%{visibility:visible}22.3306%{visibility:hidden}}.s152{animation:s152 46.53s step-end infinite;visibility:hidden}
+@keyframes s153{0%{visibility:hidden}22.3306%{visibility:visible}24.4795%{visibility:hidden}}.s153{animation:s153 46.53s step-end infinite;visibility:hidden}
+@keyframes s154{0%{visibility:hidden}24.4795%{visibility:visible}26.6285%{visibility:hidden}}.s154{animation:s154 46.53s step-end infinite;visibility:hidden}
+@keyframes s155{0%{visibility:hidden}26.6285%{visibility:visible}28.7775%{visibility:hidden}}.s155{animation:s155 46.53s step-end infinite;visibility:hidden}
+@keyframes s156{0%{visibility:hidden}28.7775%{visibility:visible}30.9265%{visibility:hidden}}.s156{animation:s156 46.53s step-end infinite;visibility:hidden}
+@keyframes s157{0%{visibility:hidden}30.9265%{visibility:visible}33.0755%{visibility:hidden}}.s157{animation:s157 46.53s step-end infinite;visibility:hidden}
+@keyframes s158{0%{visibility:hidden}33.0755%{visibility:visible}35.2245%{visibility:hidden}}.s158{animation:s158 46.53s step-end infinite;visibility:hidden}
+@keyframes s159{0%{visibility:hidden}35.2245%{visibility:visible}37.3734%{visibility:hidden}}.s159{animation:s159 46.53s step-end infinite;visibility:hidden}
+@keyframes s160{0%{visibility:hidden}37.3734%{visibility:visible}39.5224%{visibility:hidden}}.s160{animation:s160 46.53s step-end infinite;visibility:hidden}
+@keyframes s161{0%{visibility:hidden}39.5224%{visibility:visible}41.6714%{visibility:hidden}}.s161{animation:s161 46.53s step-end infinite;visibility:hidden}
+@keyframes s162{0%{visibility:hidden}41.6714%{visibility:visible}43.8204%{visibility:hidden}}.s162{animation:s162 46.53s step-end infinite;visibility:hidden}
+@keyframes s163{0%{visibility:hidden}43.8204%{visibility:visible}45.9694%{visibility:hidden}}.s163{animation:s163 46.53s step-end infinite;visibility:hidden}
+@keyframes s164{0%{visibility:hidden}45.9694%{visibility:visible}48.1184%{visibility:hidden}}.s164{animation:s164 46.53s step-end infinite;visibility:hidden}
+@keyframes s165{0%{visibility:hidden}48.1184%{visibility:visible}50.2673%{visibility:hidden}}.s165{animation:s165 46.53s step-end infinite;visibility:hidden}
+@keyframes s166{0%{visibility:hidden}50.2673%{visibility:visible}52.4163%{visibility:hidden}}.s166{animation:s166 46.53s step-end infinite;visibility:hidden}
+@keyframes s167{0%{visibility:hidden}52.4163%{visibility:visible}54.5653%{visibility:hidden}}.s167{animation:s167 46.53s step-end infinite;visibility:hidden}
+@keyframes s168{0%{visibility:hidden}54.5653%{visibility:visible}56.7143%{visibility:hidden}}.s168{animation:s168 46.53s step-end infinite;visibility:hidden}
+@keyframes s169{0%{visibility:hidden}56.7143%{visibility:visible}58.8633%{visibility:hidden}}.s169{animation:s169 46.53s step-end infinite;visibility:hidden}
+@keyframes s170{0%{visibility:hidden}58.8633%{visibility:visible}61.0122%{visibility:hidden}}.s170{animation:s170 46.53s step-end infinite;visibility:hidden}
+@keyframes s171{0%{visibility:hidden}61.0122%{visibility:visible}63.1612%{visibility:hidden}}.s171{animation:s171 46.53s step-end infinite;visibility:hidden}
+@keyframes s172{0%{visibility:hidden}63.1612%{visibility:visible}65.3102%{visibility:hidden}}.s172{animation:s172 46.53s step-end infinite;visibility:hidden}
+@keyframes s173{0%{visibility:hidden}65.3102%{visibility:visible}67.4592%{visibility:hidden}}.s173{animation:s173 46.53s step-end infinite;visibility:hidden}
+@keyframes s174{0%{visibility:hidden}67.4592%{visibility:visible}69.6082%{visibility:hidden}}.s174{animation:s174 46.53s step-end infinite;visibility:hidden}
+@keyframes s175{0%{visibility:hidden}69.6082%{visibility:visible}71.7572%{visibility:hidden}}.s175{animation:s175 46.53s step-end infinite;visibility:hidden}
+@keyframes s176{0%{visibility:hidden}71.7572%{visibility:visible}73.9061%{visibility:hidden}}.s176{animation:s176 46.53s step-end infinite;visibility:hidden}
+@keyframes s177{0%{visibility:hidden}73.9061%{visibility:visible}76.0551%{visibility:hidden}}.s177{animation:s177 46.53s step-end infinite;visibility:hidden}
+@keyframes s178{0%{visibility:hidden}76.0551%{visibility:visible}78.2041%{visibility:hidden}}.s178{animation:s178 46.53s step-end infinite;visibility:hidden}
+@keyframes s179{0%{visibility:hidden}78.2041%{visibility:visible}80.3531%{visibility:hidden}}.s179{animation:s179 46.53s step-end infinite;visibility:hidden}
+@keyframes s180{0%{visibility:hidden}80.3531%{visibility:visible}82.5021%{visibility:hidden}}.s180{animation:s180 46.53s step-end infinite;visibility:hidden}
+@keyframes s181{0%{visibility:hidden}82.5021%{visibility:visible}82.8081%{visibility:hidden}}.s181{animation:s181 46.53s step-end infinite;visibility:hidden}
+@keyframes s182{0%{visibility:hidden}82.8081%{visibility:visible}}.s182{animation:s182 46.53s step-end infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="880" height="495" rx="20" fill="#d7352b"/>
+<rect x="14" y="16" width="852" height="434" rx="12" fill="#8d1a14"/><rect x="14" y="12" width="852" height="434" rx="12" fill="#2a1512"/>
+<circle cx="34" cy="27" r="5" fill="#f4574b"/><circle cx="50" cy="27" r="5" fill="#ffd23f"/><circle cx="66" cy="27" r="5" fill="#fff4e6"/>
+<g class="r"><path d="M24 476Q23 463 34 463H52Q63 463 62 476Q62 480 58 480H54Q50 480 50 475Q50 472 47 472H39Q36 472 36 475Q36 480 32 480H28Q24 480 24 476Z" fill="#fff4e6"/></g>
+<text class="i" x="742" y="477">on hold, in impatient minutes</text><rect x="750" y="460" width="116" height="26" rx="6" fill="#c9d6a3"/>
+<g class="s0"><text class="" x="31.0" y="58.0" textLength="10.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$</text></g>
+<g class="s1"><rect x="52.6" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s2"><text class="" x="31.0" y="58.0" textLength="32.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ h</text></g>
+<g class="s3"><rect x="63.4" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s4"><text class="" x="31.0" y="58.0" textLength="43.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ ho</text></g>
+<g class="s5"><rect x="74.2" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s6"><text class="" x="31.0" y="58.0" textLength="54.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hol</text></g>
+<g class="s7"><rect x="95.8" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s8"><text class="" x="31.0" y="58.0" textLength="64.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold</text></g>
+<g class="s9"><rect x="106.6" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s10"><text class="" x="31.0" y="58.0" textLength="86.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold -</text></g>
+<g class="s11"><rect x="117.4" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s12"><text class="" x="31.0" y="58.0" textLength="97.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --</text></g>
+<g class="s13"><rect x="128.2" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s14"><text class="" x="31.0" y="58.0" textLength="108.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --i</text></g>
+<g class="s15"><rect x="139.0" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s16"><text class="" x="31.0" y="58.0" textLength="118.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --im</text></g>
+<g class="s17"><rect x="149.8" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s18"><text class="" x="31.0" y="58.0" textLength="129.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --imp</text></g>
+<g class="s19"><rect x="160.6" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s20"><text class="" x="31.0" y="58.0" textLength="140.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --impa</text></g>
+<g class="s21"><rect x="171.4" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s22"><text class="" x="31.0" y="58.0" textLength="151.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --impat</text></g>
+<g class="s23"><text class="" x="31.0" y="58.0" textLength="162.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --impati</text></g>
+<g class="s24"><rect x="193.0" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s25"><text class="" x="31.0" y="58.0" textLength="172.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --impatie</text></g>
+<g class="s26"><rect x="203.8" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s27"><text class="" x="31.0" y="58.0" textLength="183.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --impatien</text></g>
+<g class="s28"><rect x="214.6" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s29"><text class="" x="31.0" y="58.0" textLength="194.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --impatient</text></g>
+<g class="s30"><rect x="236.2" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s31"><text class="" x="31.0" y="58.0" textLength="216.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --impatient .</text></g>
+<g class="s32"><rect x="247.0" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s33"><text class="" x="31.0" y="58.0" textLength="226.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --impatient ./</text></g>
+<g class="s34"><rect x="257.8" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s35"><text class="" x="31.0" y="58.0" textLength="237.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --impatient ./b</text></g>
+<g class="s36"><rect x="268.6" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s37"><text class="" x="31.0" y="58.0" textLength="248.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --impatient ./bu</text></g>
+<g class="s38"><text class="" x="31.0" y="58.0" textLength="259.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --impatient ./bui</text></g>
+<g class="s39"><rect x="290.2" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s40"><text class="" x="31.0" y="58.0" textLength="270.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --impatient ./buil</text></g>
+<g class="s41"><rect x="301.0" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s42"><text class="" x="31.0" y="58.0" textLength="280.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --impatient ./build</text></g>
+<g class="s43"><rect x="311.8" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s44"><text class="" x="31.0" y="58.0" textLength="291.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --impatient ./build.</text></g>
+<g class="s45"><rect x="322.6" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s46"><text class="" x="31.0" y="58.0" textLength="302.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --impatient ./build.s</text></g>
+<g class="s47"><rect x="333.4" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s48"><rect x="31.0" y="221.2" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s49"><text class="c" x="31.0" y="214.8">♪</text></g>
+<g class="s50"><text class="c" x="52.6" y="214.8" textLength="604.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">You are now number 2 in the queue. We don&#x27;t know either.</text></g>
+<g class="s51"><rect x="31.0" y="243.6" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s52"><text class="c" x="31.0" y="237.2">♪</text></g>
+<g class="s53"><text class="c" x="52.6" y="237.2" textLength="529.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Your patience has been escalated to a supervisor.</text></g>
+<g class="s54"><rect x="31.0" y="266.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s55"><text class="d" x="31.0" y="259.6" textLength="291.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Compiling utils-final-FINAL</text></g>
+<g class="s56"><rect x="31.0" y="288.4" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s57"><text class="c" x="31.0" y="282.0">♪</text></g>
+<g class="s58"><text class="c" x="52.6" y="282.0" textLength="518.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Your build is still important to us. We checked.</text></g>
+<g class="s59"><text class="d" x="31.0" y="304.4" textLength="75.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking</text></g>
+<g class="s60"><rect x="117.4" y="288.4" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s61"><rect x="344.2" y="42.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s62"><text class="" x="31.0" y="58.0" textLength="313.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ hold --impatient ./build.sh</text></g>
+<g class="s63"><rect x="31.0" y="64.4" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s64"><rect x="31.0" y="86.8" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s65"><text class="d" x="31.0" y="80.4" textLength="183.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Fetching left-pad</text></g>
+<g class="s66"><text class="d" x="31.0" y="304.4" textLength="97.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking .</text></g>
+<g class="s67"><rect x="128.2" y="288.4" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s68"><text class="d" x="31.0" y="304.4" textLength="108.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking ..</text></g>
+<g class="s69"><rect x="139.0" y="288.4" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s70"><text class="d" x="31.0" y="326.8" textLength="108.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking ..</text></g>
+<g class="s71"><rect x="139.0" y="310.8" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s72"><text class="c" x="31.0" y="304.4">♪</text></g>
+<g class="s73"><text class="c" x="52.6" y="304.4" textLength="550.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">It has been 3m 5s. The pianist is asking questions.</text></g>
+<g class="s74"><text class="d" x="31.0" y="326.8" textLength="118.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking ...</text></g>
+<g class="s75"><rect x="149.8" y="310.8" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s76"><text class="d" x="31.0" y="326.8" textLength="129.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking ....</text></g>
+<g class="s77"><rect x="160.6" y="310.8" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s78"><text class="d" x="31.0" y="326.8" textLength="140.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking .....</text></g>
+<g class="s79"><rect x="171.4" y="310.8" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s80"><text class="d" x="31.0" y="326.8" textLength="151.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking ......</text></g>
+<g class="s81"><rect x="182.2" y="310.8" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s82"><text class="d" x="31.0" y="326.8" textLength="162.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking .......</text></g>
+<g class="s83"><rect x="193.0" y="310.8" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s84"><text class="d" x="31.0" y="349.2" textLength="172.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking ........</text></g>
+<g class="s85"><rect x="203.8" y="333.2" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s86"><text class="c" x="31.0" y="326.8">♪</text></g>
+<g class="s87"><text class="c" x="52.6" y="326.8" textLength="280.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">We only have the one song.</text></g>
+<g class="s88"><text class="d" x="31.0" y="349.2" textLength="183.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking .........</text></g>
+<g class="s89"><rect x="214.6" y="333.2" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s90"><text class="d" x="31.0" y="349.2" textLength="194.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking ..........</text></g>
+<g class="s91"><rect x="225.4" y="333.2" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s92"><text class="d" x="31.0" y="349.2" textLength="205.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking ...........</text></g>
+<g class="s93"><rect x="236.2" y="333.2" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s94"><text class="d" x="31.0" y="349.2" textLength="216.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking ............</text></g>
+<g class="s95"><rect x="247.0" y="333.2" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s96"><text class="d" x="31.0" y="349.2" textLength="226.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking .............</text></g>
+<g class="s97"><rect x="257.8" y="333.2" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s98"><rect x="31.0" y="109.2" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s99"><text class="d" x="31.0" y="102.8" textLength="388.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Fetching 1,203 things left-pad needs</text></g>
+<g class="s100"><text class="d" x="31.0" y="371.6" textLength="226.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking .............</text></g>
+<g class="s101"><rect x="257.8" y="355.6" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s102"><text class="c" x="31.0" y="349.2">♪</text></g>
+<g class="s103"><text class="c" x="52.6" y="349.2" textLength="529.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">We lied about the queue. There was never a queue.</text></g>
+<g class="s104"><text class="d" x="31.0" y="371.6" textLength="237.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking ..............</text></g>
+<g class="s105"><rect x="268.6" y="355.6" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s106"><text class="d" x="31.0" y="371.6" textLength="248.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking ...............</text></g>
+<g class="s107"><rect x="279.4" y="355.6" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s108"><text class="d" x="31.0" y="371.6" textLength="259.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking ................</text></g>
+<g class="s109"><rect x="290.2" y="355.6" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s110"><text class="d" x="31.0" y="371.6" textLength="270.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking .................</text></g>
+<g class="s111"><rect x="301.0" y="355.6" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s112"><text class="d" x="31.0" y="371.6" textLength="280.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking ..................</text></g>
+<g class="s113"><rect x="311.8" y="355.6" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s114"><text class="d" x="31.0" y="394.0" textLength="291.6" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking ...................</text></g>
+<g class="s115"><rect x="322.6" y="378.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s116"><text class="c" x="31.0" y="371.6">♪</text></g>
+<g class="s117"><text class="c" x="52.6" y="371.6" textLength="680.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Please don&#x27;t hang up. It gets very quiet here when you hang up.</text></g>
+<g class="s118"><text class="d" x="31.0" y="394.0" textLength="302.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking ....................</text></g>
+<g class="s119"><rect x="333.4" y="378.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s120"><text class="d" x="31.0" y="394.0" textLength="313.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking .....................</text></g>
+<g class="s121"><rect x="344.2" y="378.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s122"><text class="d" x="31.0" y="394.0" textLength="324.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking ......................</text></g>
+<g class="s123"><rect x="355.0" y="378.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s124"><text class="d" x="31.0" y="394.0" textLength="334.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking .......................</text></g>
+<g class="s125"><rect x="365.8" y="378.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s126"><text class="d" x="31.0" y="394.0" textLength="388.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Linking ....................... done</text></g>
+<g class="s127"><text class="c" x="31.0" y="416.4">♪</text></g>
+<g class="s128"><text class="c" x="52.6" y="416.4" textLength="529.2" lengthAdjust="spacingAndGlyphs" xml:space="preserve">It finished! After 5m 57s! The pianist is crying!</text></g>
+<g class="s129"><text class="" x="31.0" y="438.8" textLength="10.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$</text></g>
+<g class="s130"><rect x="52.6" y="422.8" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s131"><rect x="31.0" y="131.6" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s132"><text class="c" x="31.0" y="125.2">♪</text></g>
+<g class="s133"><text class="c" x="52.6" y="125.2" textLength="658.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Your build is important to us. You are number 1 in the queue.</text></g>
+<g class="s134"><rect x="31.0" y="154.0" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s135"><text class="d" x="31.0" y="147.6" textLength="162.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Compiling utils</text></g>
+<g class="s136"><rect x="31.0" y="176.4" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s137"><text class="c" x="31.0" y="170.0">♪</text></g>
+<g class="s138"><text class="c" x="52.6" y="170.0" textLength="680.4" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Did you know? Most questions are answered in the error message.</text></g>
+<g class="s139"><rect x="31.0" y="198.8" width="10" height="20" fill="#fff4e6" opacity=".7"/></g>
+<g class="s140"><text class="d" x="31.0" y="192.4" textLength="172.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">Compiling utils2</text></g>
+<g class="s141"><text class="b" x="74" y="479">[ a pleasant little bossa ]</text></g>
+<g class="s142"><text class="b" x="74" y="479">[ the band has noticed the clock ]</text></g>
+<g class="s143"><text class="b" x="74" y="479">[ minor key. faster. up a key. ]</text></g>
+<g class="s144"><text class="b" x="74" y="479">[ one proud chord ]</text></g>
+<g class="s145"><text class="t" x="808" y="478.5">0m 00s</text></g>
+<g class="s146"><text class="t" x="808" y="478.5">0m 10s</text></g>
+<g class="s147"><text class="t" x="808" y="478.5">0m 20s</text></g>
+<g class="s148"><text class="t" x="808" y="478.5">0m 30s</text></g>
+<g class="s149"><text class="t" x="808" y="478.5">0m 40s</text></g>
+<g class="s150"><text class="t" x="808" y="478.5">0m 50s</text></g>
+<g class="s151"><text class="t" x="808" y="478.5">1m 00s</text></g>
+<g class="s152"><text class="t" x="808" y="478.5">1m 10s</text></g>
+<g class="s153"><text class="t" x="808" y="478.5">1m 20s</text></g>
+<g class="s154"><text class="t" x="808" y="478.5">1m 30s</text></g>
+<g class="s155"><text class="t" x="808" y="478.5">1m 40s</text></g>
+<g class="s156"><text class="t" x="808" y="478.5">1m 50s</text></g>
+<g class="s157"><text class="t" x="808" y="478.5">2m 00s</text></g>
+<g class="s158"><text class="t" x="808" y="478.5">2m 10s</text></g>
+<g class="s159"><text class="t" x="808" y="478.5">2m 20s</text></g>
+<g class="s160"><text class="t" x="808" y="478.5">2m 30s</text></g>
+<g class="s161"><text class="t" x="808" y="478.5">2m 40s</text></g>
+<g class="s162"><text class="t" x="808" y="478.5">2m 50s</text></g>
+<g class="s163"><text class="t" x="808" y="478.5">3m 00s</text></g>
+<g class="s164"><text class="t" x="808" y="478.5">3m 10s</text></g>
+<g class="s165"><text class="t" x="808" y="478.5">3m 20s</text></g>
+<g class="s166"><text class="t" x="808" y="478.5">3m 30s</text></g>
+<g class="s167"><text class="t" x="808" y="478.5">3m 40s</text></g>
+<g class="s168"><text class="t" x="808" y="478.5">3m 50s</text></g>
+<g class="s169"><text class="t" x="808" y="478.5">4m 00s</text></g>
+<g class="s170"><text class="t" x="808" y="478.5">4m 10s</text></g>
+<g class="s171"><text class="t" x="808" y="478.5">4m 20s</text></g>
+<g class="s172"><text class="t" x="808" y="478.5">4m 30s</text></g>
+<g class="s173"><text class="t" x="808" y="478.5">4m 40s</text></g>
+<g class="s174"><text class="t" x="808" y="478.5">4m 50s</text></g>
+<g class="s175"><text class="t" x="808" y="478.5">5m 00s</text></g>
+<g class="s176"><text class="t" x="808" y="478.5">5m 10s</text></g>
+<g class="s177"><text class="t" x="808" y="478.5">5m 20s</text></g>
+<g class="s178"><text class="t" x="808" y="478.5">5m 30s</text></g>
+<g class="s179"><text class="t" x="808" y="478.5">5m 40s</text></g>
+<g class="s180"><text class="t" x="808" y="478.5">5m 50s</text></g>
+<g class="s181"><text class="t" x="808" y="478.5">6m 00s</text></g>
+<g class="s182"><text class="t" x="808" y="478.5">5m 57s</text></g>
+</svg>

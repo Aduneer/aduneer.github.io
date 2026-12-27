@@ -679,7 +679,7 @@ p code {
   font-size: 0.92rem;
 }
 
-/* ...and the three earlier projects, which open in place. */
+/* ...and the smaller cards, which open in place. */
 
 .project-grid {
   display: grid;

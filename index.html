@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Aduneer studies Business Informatics and learns by building: Mullion, small apps for the Windows desktop in Rust; Meatbench, a browser game that grades you like an AI model; an error monitor in Go; and a terminal flashcard app in C++."
+      content="Aduneer studies Business Informatics and learns by building: Buddy, a local AI companion; Mullion, small apps for the Windows desktop in Rust; Meatbench, a browser game that grades you like an AI model; an error monitor in Go; and a terminal flashcard app in C++."
     />
     <meta name="theme-color" content="#f3efe6" />
     <meta property="og:type" content="website" />
@@ -56,6 +56,7 @@
             <p class="intro-lead">
               I’m Aduneer, a Business Informatics student working from the
               backend out, mostly in Go and Python. Lately I’ve built
+              Buddy, a local AI companion for Windows and Mac;
               Mullion, a set of small Windows desktop apps in Rust;
               Meatbench, a browser game that grades you like an AI model;
               and sudoswipe, a dating app for your terminal.
@@ -123,7 +124,7 @@
             <article class="feature-card" id="project-mullion">
               <img class="feature-shot" src="assets/mullion-oriel.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Oriel, one of the Mullion apps: a full-screen dashboard with weather, calendar, now playing, CPU and GPU gauges, volume and open windows" />
               <div class="feature-body">
-                <p class="label">Rust · Tauri · Windows · v1.1</p>
+                <p class="label">Rust · Tauri · Windows</p>
                 <h3>Mullion</h3>
                 <p>Seven small apps for the Windows desktop: a menu bar, a launcher, a dock, window snapping, hot corners, a window overview and a second-screen dashboard. One installer, and it keeps itself up to date.</p>
                 <div class="feature-links">
@@ -151,11 +152,226 @@
 
           <!-- Project claims are kept deliberately close to the public repository READMEs. -->
           <div class="project-grid">
-            <article class="project-card" id="project-sudoswipe">
+            <article class="project-card" id="project-buddy">
               <details class="project-disclosure">
                 <summary>
                   <span class="project-card-top">
                     <span>01</span>
+                    <span>Local AI</span>
+                  </span>
+                  <h3>Buddy</h3>
+                  <span class="project-summary">
+                    A local AI companion that chats, talks, draws and
+                    lives on your screen as a small glass orb.
+                  </span>
+                  <span class="project-trace" aria-hidden="true">How many legs does a…</span>
+                  <span class="project-explore">
+                    Explore project
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 5v14M6 13l6 6 6-6" />
+                    </svg>
+                  </span>
+                </summary>
+
+                <div class="project-details">
+                  <p class="project-detail-intro">
+                    <span>Where it runs</span>
+                    The models run on your own machine. No account, no
+                    subscription.
+                  </p>
+
+                  <figure class="project-screenshot project-screenshot-terminal">
+                    <a href="assets/buddy-pet.webp" data-lightbox data-width="1180" data-height="800" aria-label="View Buddy on the desktop larger"><img src="assets/buddy-pet.webp" width="1180" height="800" loading="lazy" decoding="async" alt="Buddy’s glass orb under its small chat window, answering whether cereal for dinner is acceptable" /></a>
+                    <figcaption>The orb on the desktop, with its small chat</figcaption>
+                  </figure>
+
+                  <dl class="project-facts">
+                    <div>
+                      <dt>Built around</dt>
+                      <dd>
+                        Gemma 4 for the chat, Kokoro or Caramel-2 for the
+                        voice, and Z-Image Turbo for the pictures.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Includes</dt>
+                      <dd>
+                        Live talk you can interrupt, personalities, memory as
+                        plain Markdown notes, and hands that press buttons in
+                        the apps you allow.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Needs</dt>
+                      <dd>
+                        Windows 11, or a Mac with an Apple chip. On Windows,
+                        live talk and pictures want an NVIDIA card.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Optional</dt>
+                      <dd>
+                        A body: a pair of eyes for your desk, built around an
+                        ESP32. You solder it yourself.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Current scope</dt>
+                      <dd>
+                        Built on one laptop, and not tried on many others yet.
+                      </dd>
+                    </div>
+                  </dl>
+                </div>
+              </details>
+              <div class="project-actions">
+                <a href="https://github.com/user-attachments/assets/7e42e45d-aa43-4d70-9a89-72eba333ee18" target="_blank" rel="noopener noreferrer">Launch video <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+                <a href="https://github.com/Aduneer/orbuddy" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+              </div>
+            </article>
+
+
+            <article class="project-card" id="project-caramel">
+              <details class="project-disclosure">
+                <summary>
+                  <span class="project-card-top">
+                    <span>02</span>
+                    <span>Text to speech</span>
+                  </span>
+                  <h3>Caramel-2 on Windows</h3>
+                  <span class="project-summary">
+                    Cloudy’s English text-to-speech model, running on
+                    Windows. The model is theirs, the port is mine.
+                  </span>
+                  <span class="project-trace" aria-hidden="true">MLX → PyTorch</span>
+                  <span class="project-explore">
+                    Explore project
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 5v14M6 13l6 6 6-6" />
+                    </svg>
+                  </span>
+                </summary>
+
+                <div class="project-details">
+                  <p class="project-detail-intro">
+                    <span>Why it exists</span>
+                    Buddy speaks with it. Cloudy wrote the original for
+                    Apple’s MLX, so I ported it.
+                  </p>
+
+                  <dl class="project-facts">
+                    <div>
+                      <dt>Built around</dt>
+                      <dd>
+                        Cloudy’s code rewritten in PyTorch, with the same
+                        weights. They distilled the model from OpenBMB’s VoxCPM2.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Includes</dt>
+                      <dd>
+                        A small web page, a command line, two Python functions,
+                        and a local server that understands OpenAI’s speech
+                        format.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Speed</dt>
+                      <dd>
+                        First sound after about 0.2 s, then about 3x real time,
+                        on a laptop RTX 3060. No other machine has been
+                        measured.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Current scope</dt>
+                      <dd>
+                        Unofficial, and NVIDIA cards only. Now and then a line
+                        comes out wrong.
+                      </dd>
+                    </div>
+                  </dl>
+                </div>
+              </details>
+              <div class="project-actions">
+                <a href="https://github.com/user-attachments/assets/67dad28e-9490-4a2a-ab95-28f4abde8c03" target="_blank" rel="noopener noreferrer">Demo <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+                <a href="https://github.com/Aduneer/caramel-2-windows" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+                <a href="https://github.com/naklecha/caramel-2" target="_blank" rel="noopener noreferrer">Original <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+              </div>
+            </article>
+
+
+            <article class="project-card" id="project-please-hold">
+              <details class="project-disclosure">
+                <summary>
+                  <span class="project-card-top">
+                    <span>03</span>
+                    <span>Terminal tools</span>
+                  </span>
+                  <h3>Please Hold</h3>
+                  <span class="project-summary">
+                    Hold music for slow commands. A small band plays until
+                    yours is done.
+                  </span>
+                  <span class="project-trace" aria-hidden="true">hold cargo build</span>
+                  <span class="project-explore">
+                    Explore project
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M12 5v14M6 13l6 6 6-6" />
+                    </svg>
+                  </span>
+                </summary>
+
+                <div class="project-details">
+                  <p class="project-detail-intro">
+                    <span>Why it exists</span>
+                    Your build is important to us. You are number 1 in the
+                    queue.
+                  </p>
+
+                  <figure class="project-screenshot project-screenshot-terminal">
+                    <a href="assets/please-hold-hero.svg" data-lightbox data-width="880" data-height="420" aria-label="View the Please Hold picture larger"><img src="assets/please-hold-hero.svg" width="880" height="420" loading="lazy" decoding="async" alt="A red desk phone plays music beside a terminal running hold cargo build" /></a>
+                    <figcaption>Do not press 1. There is no 1.</figcaption>
+                  </figure>
+
+                  <dl class="project-facts">
+                    <div>
+                      <dt>Built around</dt>
+                      <dd>
+                        Rust, and one original 16-bar tune played by a small
+                        synthesiser. No recordings, no samples.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Includes</dt>
+                      <dd>
+                        A band that copes worse the longer you wait, a voice
+                        that thanks you for your patience, and a sad trombone
+                        for when it fails.
+                      </dd>
+                    </div>
+                    <div>
+                      <dt>Current scope</dt>
+                      <dd>
+                        Works on Windows 11 and Linux. macOS should work, but
+                        nobody has picked up yet.
+                      </dd>
+                    </div>
+                  </dl>
+                </div>
+              </details>
+              <div class="project-actions">
+                <a href="assets/please-hold-demo.svg" data-lightbox data-width="880" data-height="495" data-alt="A terminal runs hold --impatient ./build.sh. While the build crawls along, the voice on the line admits there was never a queue. Then it finishes, and the pianist is crying." data-caption="A real call, the best of 400">Watch demo <span aria-hidden="true">▶</span></a>
+                <a href="https://github.com/Aduneer/please-hold" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+              </div>
+            </article>
+
+
+            <article class="project-card" id="project-sudoswipe">
+              <details class="project-disclosure">
+                <summary>
+                  <span class="project-card-top">
+                    <span>04</span>
                     <span>Terminal tools</span>
                   </span>
                   <h3>sudoswipe</h3>
@@ -220,7 +436,7 @@
               <details class="project-disclosure">
                 <summary>
                   <span class="project-card-top">
-                    <span>02</span>
+                    <span>05</span>
                     <span>Error monitoring</span>
                   </span>
                   <h3>Faultwing</h3>
@@ -284,7 +500,7 @@
               <details class="project-disclosure">
                 <summary>
                   <span class="project-card-top">
-                    <span>03</span>
+                    <span>06</span>
                     <span>Terminal learning</span>
                   </span>
                   <h3>FlashTerm</h3>

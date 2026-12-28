@@ -1,0 +1,33 @@
+/* Shutter's window on a phone: the same house, two windows wide. desk.js sets .narrow and --z. */
+#scene.narrow { width: 460px; height: 1096px; zoom: var(--z) !important; }
+.narrow #sky { height: 210px; }
+.narrow header { height: 172px; padding: 20px 20px 0; display: block; }
+.narrow nav { display: none; }
+.narrow #lede { max-width: none; }
+.narrow .never { width: 240px; margin: 12px 0 0; }
+.narrow #never { height: 50px; font-size: 18px; }
+.narrow #moon { left: 340px; top: 34px; }
+.narrow #cat { left: 372px; top: 131px; }
+.narrow #roof { top: 172px; }
+.narrow #house { top: 190px; padding: 18px 20px 0; }
+.narrow .floor { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 20px; }
+.narrow .pane { height: 92px; }
+.narrow .ledge { margin: 12px -20px 0; padding: 0 20px; }
+.narrow .ledge span { font-size: 0; }
+.narrow .ledge span::after { content: "Turned off, and hoped for the best."; font-size: 12px; }
+.narrow #hope { margin: 0 -20px; padding: 10px 20px 0; }
+.narrow footer { padding: 0 10px; }
+.narrow #open-paint { display: none; }
+.narrow #diary { padding: 20px; }
+.narrow #pages p { display: block; }
+.narrow #pages time { display: block; }
+
+/* A finger has nowhere to hover, so a window just tapped shut stays shut. */
+@media (hover: none) {
+  .shut:hover .slats u { transform: none; transition: transform 0.4s cubic-bezier(0.5, 0.05, 0.3, 1.16) calc((7 - var(--n)) * 30ms); }
+  .shut:hover .room { filter: brightness(0.15); }
+  .shut:hover .card { transform: translateY(82px); }
+  .nag:hover .pane { transform: none; }
+  .nag:hover small em { opacity: 1; }
+  .nag:hover small::after { opacity: 0; }
+}

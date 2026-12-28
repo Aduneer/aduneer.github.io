@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Try Mullion in your browser</title>
+  <meta name="description" content="A pretend PC to try Mullion on: small free apps that fix the annoying parts of Windows.">
+  <meta name="theme-color" content="#1b1430">
+  <!-- Shared links need the full address: change these three if the page moves. -->
+  <link rel="canonical" href="https://aduneer.github.io/mullion/">
+  <meta property="og:url" content="https://aduneer.github.io/mullion/">
+  <meta property="og:image" content="https://aduneer.github.io/mullion/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A desert at dusk on a pretend Windows desktop. A house with lit windows, each one a Windows nag, and a button: Remind me never">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Windows would like a word. Try Mullion in your browser">
+  <meta property="og:description" content="A pretend PC with one good button on it: Remind me never. Nothing to install.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="apps/icons/mullion.svg">
+  <link rel="preload" as="image" href="wall.webp">
+  <link rel="stylesheet" href="desk.css">
+</head>
+<body>
+  <div id="wall"><div id="night"></div></div>
+
+  <p id="strip"><span>A pretend PC to try <b>Mullion</b> on. Nothing here is real.</span><a href="https://github.com/Aduneer/Mullion/releases/latest">Download</a></p>
+
+  <section id="shutter" class="win" aria-label="Shutter"><iframe title="Shutter, one of Mullion's apps"></iframe></section>
+
+  <section id="note" class="win" aria-label="Read me">
+    <div class="caption">Read me - Notes</div>
+    <div class="paper">
+      <div class="before">
+        <h1>This isn’t really your PC.</h1>
+        <p>It’s a pretend one, to try <b>Mullion</b> on: small free apps that fix the annoying parts of Windows.</p>
+        <p class="wide">Start with <b>Remind me never</b>.</p>
+      </div>
+      <div class="after">
+        <h1>Hear that? Nothing.</h1>
+        <p>On a real PC, <b>Shutter</b> stays and listens. If Windows opens one again, it closes it again.</p>
+        <p class="wide">Now try the search: press <kbd>/</kbd></p>
+      </div>
+      <a id="get" href="https://github.com/Aduneer/Mullion/releases/latest">Download Mullion</a>
+      <p class="small">Free, for Windows 10 and 11. Windows may warn you about it: it isn’t code-signed, because that costs money every month.</p>
+      <p class="small">These are the apps’ real windows with made-up data. Nothing on your computer changes.</p>
+    </div>
+  </section>
+
+  <div id="toasts" aria-label="Pretend Windows pop-ups"></div>
+
+  <button id="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/></svg>Search this PC<kbd>/</kbd></button>
+
+  <iframe id="menu" title="Lintel's menus" tabindex="-1"></iframe>
+  <iframe id="bar" title="Lintel, the menu bar"></iframe>
+  <iframe id="dock" title="Apron, the dock"></iframe>
+
+  <div id="tries"><span>Try</span><button>code</button><button>18.50 * 3</button><button>#ff8800</button><button>lisbon</button><button>5 miles in km</button><small>On your PC, Fanlight opens with Alt + Space</small></div>
+  <div id="win"><iframe id="panel" title="Fanlight, the search"></iframe></div>
+
+  <div id="say" role="status"></div>
+  <div id="log" hidden></div>
+  <script src="desk.js"></script>
+</body>
+</html>

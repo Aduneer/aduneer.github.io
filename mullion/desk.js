@@ -3,7 +3,8 @@
 // in its page (apps/shutter/mock.js); Apron's dock is answered here.
 "use strict";
 const $ = id => document.getElementById(id);
-const small = matchMedia("(max-width: 820px), (max-height: 520px)");
+const page = matchMedia("(max-height: 520px)");   // too short for a desktop
+const phone = matchMedia("(max-width: 820px) and (min-height: 521px)");
 const url = path => new URL(path, document.baseURI).href;
 const shutter = $("shutter"), shutterFrame = shutter.querySelector("iframe");
 
@@ -31,7 +32,7 @@ function putAway(id) {
   raise(["shutter", "note"].find(w => !isAway(w)) ?? null);
 }
 function drag(el, handle, e) {
-  if (small.matches || e.button) return;
+  if (page.matches || phone.matches || e.button) return;
   // Screen positions, since the pointer may be in a page inside this one.
   const x0 = e.screenX, y0 = e.screenY, left = el.offsetLeft, top = el.offsetTop;
   handle.setPointerCapture(e.pointerId);
@@ -52,7 +53,7 @@ const LOUD = ["finish-setup", "explorer-offers", "tips"];
 const days = {}, back = {};
 let nags = [];
 function toast(id) {
-  if (small.matches || $(`toast-${id}`) || !nags.find(n => n.id === id)?.open) return;
+  if (page.matches || $(`toast-${id}`) || !nags.find(n => n.id === id)?.open) return;
   const card = shutterFrame.contentDocument.querySelector(`[data-id="${id}"] .card`);
   const t = document.createElement("div");
   t.className = "toast out";
@@ -90,6 +91,7 @@ function heard(now) {
   if (quiet === nags.every(n => !n.open)) return;
   quiet = !quiet;
   document.body.classList.toggle("quiet", quiet);
+  if (quiet && phone.matches) setTimeout(() => quiet && say("Hear that? Nothing."), 2600);
   // The glass of the bar and the dock shows the wallpaper: halfway through its fade.
   setTimeout(() => { window.LintelHost?.emit("backdrop", null); emitDock("settings", dockSettings); }, 1100);
 }
@@ -113,11 +115,20 @@ shutterFrame.addEventListener("load", async () => {
 });
 function fit() {
   const scene = shutterFrame.contentDocument?.getElementById("scene"), w = document.documentElement.clientWidth;
+  shutter.style.removeProperty("--h");
+  shutter.style.removeProperty("--w");
+  shutterFrame.style.height = "";
   if (!scene) return;
-  const narrow = small.matches && w < 600;
+  const narrow = phone.matches && w < 600;
   scene.classList.toggle("narrow", narrow);
-  scene.style.setProperty("--z", w / 460);
-  shutterFrame.style.height = small.matches ? `${narrow ? 1096 * w / 460 : 720 * w / 920}px` : "";
+  if (page.matches) shutterFrame.style.height = `${720 * w / 920}px`;
+  if (phone.matches) {
+    // As wide as fits between the strip and the dock.
+    const [sw, sh] = narrow ? [480, 640] : [920, 720], z = Math.min((w - 20) / sw, (innerHeight - 54 - 70 - 12) / sh);
+    scene.style.setProperty("--z", z);
+    shutter.style.setProperty("--w", `${sw * z}px`);
+    shutter.style.setProperty("--h", `${sh * z}px`);
+  }
 }
 addEventListener("resize", fit);
 
@@ -138,7 +149,7 @@ function dockItems() {
   const item = (key, name, icon, windows = []) => ({ key, name, icon, pinned: true, windows });
   const win = id => [{ hwnd: 1, pid: 1, title: "", front: front === id, minimized: isAway(id) }];
   return [item("shutter", "Shutter", url("apps/icons/shutter.svg"), win("shutter")), item("note", "Read me", noteIcon, win("note")),
-    item("fanlight", "Fanlight", url("apps/icons/fanlight.svg")), ...Object.entries(OTHERS).map(([key, [name]]) => item(key, name, url(`apps/icons/${key}.svg`)))];
+    item("fanlight", "Fanlight", url("apps/icons/fanlight.svg")), ...Object.entries(OTHERS).filter(([key]) => !phone.matches || !["mitre", "lintel", "apron"].includes(key)).map(([key, [name]]) => item(key, name, url(`apps/icons/${key}.svg`)))];
 }
 const drawDock = () => emitDock("items", dockItems());
 
@@ -151,8 +162,8 @@ window.Desk = {
     activate({ key }) {
       if (key === "fanlight") return void search();
       if (OTHERS[key]) return void say(OTHERS[key][1]);
-      // The note stays: it has the download on it.
-      if (key !== "note" && front === key && !isAway(key)) { putAway(key); return "minimize"; }
+      // The note stays, as it has the download on it. A phone has that at the top, and less room.
+      if ((key !== "note" || phone.matches) && front === key && !isAway(key)) { putAway(key); return "minimize"; }
       show(key);
       return "focus";
     },
@@ -167,7 +178,7 @@ window.Desk = {
 
   // From the pages (frame.js): a key pressed, and a click in one of them.
   key(e) {
-    if (small.matches || e.altKey) return false;
+    if (page.matches || e.altKey) return false;
     const typing = e.target.closest?.("input, textarea");
     if ((e.key === "/" && !e.ctrlKey && !typing) || (e.key.toLowerCase() === "k" && (e.ctrlKey || e.metaKey))) {
       e.preventDefault();
@@ -180,7 +191,7 @@ window.Desk = {
   touched(frame) {
     if (frame !== $("panel")) window.FanlightHost?.hide();
     if (frame !== $("menu") && frame !== $("bar")) window.LintelHost?.hideMenu();
-    if (frame === shutterFrame) raise("shutter");
+    if (frame === shutterFrame) { if (phone.matches && !isAway("note")) putAway("note"); raise("shutter"); }
   },
 
   // Something was opened from the search, or asked for in a menu.
@@ -196,7 +207,7 @@ window.Desk = {
 };
 
 function search(only = null) {
-  window.LintelHost.hideMenu();
+  window.LintelHost?.hideMenu();
   window.FanlightHost.show();
   window.FanlightHost.only(only);
 }
@@ -217,18 +228,24 @@ $("tries").addEventListener("click", e => {
 new MutationObserver(() => document.body.classList.toggle("searching", $("win").classList.contains("on"))).observe($("win"), { attributes: true, attributeFilter: ["class"] });
 
 // ---- Start ----
-shutterFrame.src = "apps/shutter/index.html?mode=dark&mullion=1";
+shutterFrame.src = "apps/shutter/index.html?mode=dark&mullion=1&v=2";
 shutter.style.zIndex = 10;
-let started = false;
+const loaded = new Set();
+const load = app => { if (!loaded.has(app)) document.body.append(Object.assign(document.createElement("script"), { src: `apps/${app}/host.js` })); loaded.add(app); };
 function start() {
   fit();
-  // A phone gets Shutter alone, and loads nothing else.
-  if (started || small.matches) return;
-  started = true;
-  $("dock").src = "apps/apron/dock.html";
-  for (const app of ["lintel", "fanlight"]) document.body.append(Object.assign(document.createElement("script"), { src: `apps/${app}/host.js` }));
+  drawDock();
+  // On its side a phone gets Shutter alone; upright, everything but Lintel's bar, which needs the width.
+  if (page.matches) return;
+  if (!loaded.size) {
+    $("dock").src = "apps/apron/dock.html";
+    if (phone.matches) $("note").classList.add("away");
+  }
+  load("fanlight");
+  if (!phone.matches) load("lintel");
   new Image().src = "night.webp";
   if (nags.length) heard(nags);
 }
-small.addEventListener("change", start);
+page.addEventListener("change", start);
+phone.addEventListener("change", start);
 start();

@@ -8,6 +8,54 @@
     'color:#5f625d;font-family:monospace;font-size:12px'
   );
 
+  /* The duck rides the curve: a run-up when the page opens, then further with every scroll. */
+
+  const surf = () => {
+    const scene = duck.parentElement;
+    /* Centre of the glowing curve, in picture pixels (2560 wide). */
+    const P = [[860,895],[980,894.5],[1100,892],[1220,888],[1300,883],[1380,876],[1460,866],[1540,852],[1620,831],[1700,802],[1740,781],[1780,753],[1820,710],[1846,655],[1858,595]];
+    const L = [0];
+    for (let i = 1; i < P.length; i++) L[i] = L[i-1] + Math.hypot(P[i][0]-P[i-1][0], P[i][1]-P[i-1][1]);
+    const at = (d) => {
+      let i = 1; while (i < P.length - 1 && L[i] < d) i++;
+      const k = (d - L[i-1]) / (L[i] - L[i-1]);
+      return [P[i-1][0] + k*(P[i][0]-P[i-1][0]), P[i-1][1] + k*(P[i][1]-P[i-1][1])];
+    };
+    const total = L[L.length-1], rest = 0.19;
+    const still = reducedMotion.matches;
+    let shown = still ? rest : 0.02;
+    const put = (t) => {
+      const s = scene.offsetWidth / 2560, d = t * total;
+      const [x, y] = at(d), a = at(Math.max(0, d-45)), b = at(Math.min(total, d+45));
+      const deg = Math.atan2(b[1]-a[1], b[0]-a[0]) * 180 / Math.PI;
+      duck.style.transform = `translate(${x*s - duck.offsetWidth/2}px, ${(y+2)*s - duck.offsetHeight*0.97}px) rotate(${deg}deg)`;
+    };
+    const target = () => still ? rest : rest + (0.97 - rest) * Math.min(1, scrollY / 620) ** 1.4;
+    let raf = 0;
+    const tick = () => {
+      const to = target(); shown += (to - shown) * 0.085; put(shown);
+      raf = Math.abs(to - shown) > 0.0004 ? requestAnimationFrame(tick) : 0;
+    };
+    const wake = () => { if (!raf) raf = requestAnimationFrame(tick); };
+    addEventListener('scroll', wake, { passive: true });
+    addEventListener('resize', () => put(shown));
+    duck.complete ? wake() : duck.addEventListener('load', wake);
+  };
+  const duck = document.querySelector('.surfer');
+  if (duck) surf();
+
+  /* A link to a project in the folded part opens it. */
+
+  const reveal = () => {
+    const target = location.hash.startsWith('#project-') && document.getElementById(location.hash.slice(1));
+    const fold = target && target.closest('.more-projects');
+    if (!fold || fold.open) return;
+    fold.open = true;
+    target.scrollIntoView();
+  };
+  reveal();
+  window.addEventListener('hashchange', reveal);
+
   /* ID card: flip it with the button, a tap, or a flick. */
 
   const card = document.querySelector('[data-id-card]');

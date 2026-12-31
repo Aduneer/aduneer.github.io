@@ -22,25 +22,26 @@
   font-display: swap;
 }
 
-/* Warm white, near-black, one teal, and a little duck yellow. Polished on
-   purpose: the contrast with the duck is the point. */
+/* Space, warm white, the orange of a star, and a little duck yellow. */
 :root {
-  --paper: #fbfaf7;
-  --card: #ffffff;
-  --ink: #111312;
-  --ink-2: #3c413f;
-  --muted: #6b706d;
-  --line: #e8e5de;
-  --line-strong: #d5d1c7;
-  --accent: #1b6f74;
+  color-scheme: dark;
+  --paper: #0e0b10;
+  --card: #17131a;
+  --ink: #f6efe4;
+  --ink-2: #cdc5bd;
+  --muted: #9d958f;
+  --line: rgba(246, 239, 228, 0.11);
+  --line-strong: rgba(246, 239, 228, 0.26);
+  --accent: #ff9d4d;
+  --dark: #140f12;
   --duck: #f2d45c;
   --radius: 22px;
   --radius-lg: 32px;
-  --night: #131514;
+  --night: #17131a;
   --night-ink: #efe8da;
   --night-muted: #a9aca5;
-  --night-line: rgba(239, 232, 218, 0.14);
-  --night-accent: #86d0cf;
+  --night-line: rgba(246, 239, 228, 0.13);
+  --night-accent: #ffb06b;
   --font-ui: "Aduneer Sans", Inter, system-ui, sans-serif;
   --font-mono: "Aduneer Iosevka", ui-monospace, "SFMono-Regular", "Cascadia Code", Menlo,
     Monaco, Consolas, "Liberation Mono", monospace;
@@ -116,7 +117,7 @@ code {
 p code {
   padding: 1px 5px;
   border-radius: 4px;
-  background: rgba(27, 29, 28, 0.06);
+  background: rgba(246, 239, 228, 0.09);
 }
 
 ::selection {
@@ -183,7 +184,7 @@ p code {
 
 .site-header {
   border-bottom: 1px solid var(--line);
-  background: rgba(251, 250, 247, 0.86);
+  background: rgba(14, 11, 16, 0.78);
 }
 
 @media (min-width: 700px) {
@@ -1233,7 +1234,7 @@ html:has(.lightbox[open]) {
 }
 
 .flash-feedback.is-wrong {
-  color: #a33a2c;
+  color: #ff8a73;
 }
 
 .flash-boxes {
@@ -1273,7 +1274,7 @@ html:has(.lightbox[open]) {
 
 .flash-boxes li.is-current {
   border-color: var(--accent);
-  background: rgba(27, 111, 116, 0.07);
+  background: rgba(255, 157, 77, 0.1);
 }
 
 .flash-boxes li.is-pulse {
@@ -1881,12 +1882,12 @@ html:has(.lightbox[open]) {
 .note-prose code {
   padding: 1px 5px;
   border-radius: 4px;
-  background: rgba(27, 29, 28, 0.06);
+  background: rgba(246, 239, 228, 0.09);
 }
 
 .note-prose kbd {
   padding: 1px 6px;
-  border: 1px solid rgba(27, 29, 28, 0.16);
+  border: 1px solid rgba(246, 239, 228, 0.24);
   border-bottom-width: 2px;
   border-radius: 4px;
   font-family: var(--font-mono);
@@ -2072,7 +2073,7 @@ html:has(.lightbox[open]) {
   margin-left: 0.45em;
   vertical-align: -0.2em;
   border-radius: 4px;
-  background: url("assets/brand-mark-duck.webp") center / cover;
+  background: url("assets/duck-surfing.webp") center / contain no-repeat;
 }
 
 /* Colophon */
@@ -2189,3 +2190,157 @@ html:has(.lightbox[open]) {
     animation: none !important;
   }
 }
+
+/* Space --------------------------------------------------------------------- */
+::selection { color: var(--dark); }
+.button { background: var(--ink); color: var(--dark); }
+.button:hover { background: var(--duck); color: var(--dark); }
+.fugazi-output { background: #0e0b10; }
+.project-screenshot { background: #241e25; }
+.rabbit-door::after { background: #2c2329; }
+.feature-card:hover, .feature-card:focus-within,
+.project-card:hover, .project-card:focus-within {
+  border-color: rgba(255, 157, 77, 0.55);
+  box-shadow: 0 30px 70px -40px rgba(255, 106, 30, 0.55);
+}
+
+/* The opening: Earth, a curve, a star, and somebody on their way. */
+.intro { min-height: 850px; padding: 72px 0 0; }
+.intro::before { display: none; }
+.intro-grid { display: block; }
+.intro h1 { max-width: 15ch; }
+.intro-lead { max-width: 33rem; margin-top: 24px; font-size: 1.13rem; }
+.intro-links { margin-top: 28px; }
+.scene {
+  --w: clamp(1850px, 146vw, 2700px);
+  position: absolute; z-index: -1;
+  top: 545px; left: 73%;
+  width: var(--w); aspect-ratio: 16 / 9;
+  transform: translate(-57.97%, -51.67%);
+  -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 98%);
+  mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 98%);
+  pointer-events: none;
+}
+.scene > img:not(.surfer) { width: 100%; height: 100%; }
+.intro::after {
+  content: ""; position: absolute; inset: auto 0 0; z-index: -1; height: 130px;
+  background: linear-gradient(transparent, var(--paper));
+}
+.surfer {
+  position: absolute; top: 0; left: 0; width: 6.64%;
+  transform-origin: 50% 97%;
+  will-change: transform;
+}
+.intro-mark {
+  background: linear-gradient(90deg, #fff, #ffd9a8) no-repeat 0 96% / 100% 4px;
+  filter: drop-shadow(0 0 9px rgba(255, 190, 120, 0.75));
+}
+@keyframes intro-mark { from { background-size: 0% 4px; } }
+
+/* Lines that keep getting closer: each gap is about half the last one. */
+.intro ~ .section > .wrap::before {
+  content: ""; display: block; height: 46px; margin-bottom: clamp(40px, 5vw, 60px);
+  background:
+    linear-gradient(#ffcf7a, #ffcf7a) 0 0 / 100% 1px,
+    linear-gradient(#ffb45e, #ffb45e) 0 22px / 100% 1px,
+    linear-gradient(#ff9d4d, #ff9d4d) 0 33px / 100% 1px,
+    linear-gradient(#ff8a3c, #ff8a3c) 0 39px / 100% 1px,
+    linear-gradient(#ff7a30, #ff7a30) 0 42px / 100% 1px,
+    linear-gradient(#ff6a25, #ff6a25) 0 44px / 100% 2px;
+  background-repeat: no-repeat;
+  -webkit-mask-image: linear-gradient(90deg, #000, transparent 85%);
+  mask-image: linear-gradient(90deg, #000, transparent 85%);
+  opacity: 0.6;
+}
+.intro ~ .section > .about-grid::before { grid-column: 1 / -1; margin-bottom: 24px; }
+.intro ~ .section { padding-top: clamp(64px, 8vw, 100px); }
+.intro ~ #projects { padding-top: 30px; }
+
+/* About: the card moved in here. */
+.about-grid { grid-template-columns: minmax(0, 1.25fr) minmax(300px, 0.85fr); align-items: start; gap: 20px clamp(40px, 6vw, 88px); }
+.about-grid h2 { margin-bottom: 26px; }
+.id-face { box-shadow: 0 40px 90px -40px rgba(255, 106, 30, 0.5); border: 1px solid var(--line); }
+.plaster { position: relative; white-space: nowrap; }
+.plaster::after {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 46px; height: 17px; border-radius: 9px;
+  transform: translate(-50%, -50%) rotate(-9deg);
+  background:
+    radial-gradient(circle, #b98d68 1px, transparent 1.4px) 5px 3px / 5px 5px no-repeat,
+    linear-gradient(90deg, transparent 32%, #f6e3cb 32% 68%, transparent 68%), #e3bd97;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  transition: transform 300ms cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+.plaster:hover::after { transform: translate(-50%, -165%) rotate(14deg); }
+
+/* The end of the page is the surface of the star. */
+.footer-top { background: #1a0d08; border: 1px solid rgba(255, 157, 77, 0.25); }
+.footer-top::before {
+  background:
+    linear-gradient(90deg, #1a0d08 22%, rgba(26, 13, 8, 0.55) 60%, rgba(26, 13, 8, 0.1)),
+    url("assets/space-scene.webp") 63% 50% / 230% auto;
+}
+.footer-email { background: var(--ink); color: var(--dark); }
+
+@media (max-width: 900px) {
+  .intro { min-height: 0; padding: 48px 0 430px; }
+  .scene { --w: 1240px; top: auto; bottom: 210px; left: 66%; transform: translate(-57.97%, 48.33%); }
+  .about-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 560px) {
+  .intro { padding-bottom: 330px; }
+  .scene { --w: 1000px; bottom: 165px; left: 73%; }
+}
+@media (prefers-reduced-motion: reduce) { .plaster::after { transition: none; } }
+
+/* Keep the stars out of the sentences. */
+.intro-grid > div { position: relative; }
+.intro-grid > div::before {
+  content: ""; position: absolute; z-index: -1; inset: -50px auto -14px -90px; width: 800px; max-width: calc(100vw + 60px);
+  background: var(--paper);
+  -webkit-mask-image: linear-gradient(90deg, #000 72%, transparent), linear-gradient(transparent, #000 60px calc(100% - 40px), transparent);
+  mask-image: linear-gradient(90deg, #000 72%, transparent), linear-gradient(transparent, #000 60px calc(100% - 40px), transparent);
+  -webkit-mask-composite: source-in; mask-composite: intersect;
+}
+.plaster::after { left: auto; right: -9px; top: -7px; width: 28px; height: 12px; transform: rotate(24deg); background-position: 3px 2px, 0 0, 0 0; }
+.plaster:hover::after { transform: translate(10px, -14px) rotate(70deg); }
+@media (min-width: 901px) { .intro { min-height: clamp(850px, 53vw, 1040px); } }
+
+/* The smaller half of the projects waits behind a button. */
+.more-projects > summary { display: flex; justify-content: center; margin-top: 32px; list-style: none; cursor: pointer; }
+.more-projects > summary::-webkit-details-marker { display: none; }
+.more-projects > .project-grid { margin-top: 32px; }
+.button-quiet { border: 1px solid var(--line-strong); background: transparent; color: var(--ink); }
+.more-projects > summary:hover .button-quiet { border-color: var(--accent); background: transparent; color: var(--ink); }
+.more-projects:not([open]) .when-open, .more-projects[open] .when-closed { display: none; }
+.more-projects > summary:focus-visible { outline: none; }
+.more-projects > summary:focus-visible .button { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+/* Inner pages: the same star, just looking in from the side. */
+.page-intro::before, .note-hero::before {
+  inset: auto; top: 40%; left: 97%; width: 1750px; aspect-ratio: 16 / 9;
+  transform: translate(-57.97%, -51.67%);
+  background: url("assets/space-scene.webp") center / 100% auto;
+  -webkit-mask-image: radial-gradient(circle 470px at 57.97% 51.67%, #000 44%, transparent);
+  mask-image: radial-gradient(circle 470px at 57.97% 51.67%, #000 44%, transparent);
+}
+.page-intro::after, .note-hero::after {
+  content: ""; position: absolute; inset: auto 0 0; z-index: -1; height: 46%;
+  background: linear-gradient(transparent, var(--paper) 92%);
+}
+.hole-intro::before { display: none; }
+.milestone-boot { border-color: rgba(255, 157, 77, 0.45); }
+.note-watch a:hover .note-watch-label { color: var(--dark); }
+@media (max-width: 900px) {
+  .page-intro::before, .note-hero::before { top: 4%; left: 106%; width: 1050px; opacity: 0.6;
+    -webkit-mask-image: radial-gradient(circle 235px at 57.97% 51.67%, #000 40%, transparent);
+    mask-image: radial-gradient(circle 235px at 57.97% 51.67%, #000 40%, transparent); }
+}
+
+/* 404: the duck has left the building, and the solar system. */
+.lost::before { display: none; }
+.lost-hole { position: relative; width: clamp(240px, 32vw, 420px); }
+.lost-hole img { height: auto; }
+.lost-hole > .lost-duck { position: absolute; top: -34%; left: 2%; width: 25%; border-radius: 0; box-shadow: none; transform: rotate(-24deg); animation: adrift 14s ease-in-out infinite alternate; }
+@keyframes adrift { to { transform: translate(38%, 34%) rotate(28deg) scale(0.82); } }
+@media (max-width: 640px) { .lost-hole { grid-row: 1; margin: 70px auto 0; } }
+@media (prefers-reduced-motion: reduce) { .lost-hole > .lost-duck { animation: none; } }
